@@ -1,39 +1,9 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://news-hack.onrender.com/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://news-hack.onrender.com/index.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://news-hack.onrender.com/about.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://news-hack.onrender.com/contact.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://news-hack.onrender.com/privacy.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://news-hack.onrender.com/terms.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-</urlset>
+    # Fix: regenerate sitemap including posts
+    with open('sitemap.xml', 'w', encoding='utf-8') as f:
+        f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
+        for page in ['index.html','about.html','contact.html','privacy.html','terms.html']:
+            f.write(f'  <url><loc>https://news-hack.onrender.com/{page}</loc></url>\n')
+        for art in unique:
+            slug = slugify(art['title'])
+            f.write(f'  <url><loc>https://news-hack.onrender.com/posts/{slug}.html</loc></url>\n')
+        f.write('</urlset>\n')
