@@ -17,7 +17,6 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="HackWatch — Global hacking & cyber incidents">
   <meta name="twitter:description" content="Latest hacking news, data breaches, ransomware, and cyber attacks worldwide.">
-  <!-- Sitemap reference (for crawlers) -->
   <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -28,7 +27,6 @@
       line-height: 1.6;
     }
     .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
-    /* header */
     .site-header {
       background: #0b1120;
       color: white;
@@ -69,7 +67,6 @@
     }
     .nav a:hover, .nav a.active { color: white; }
     .nav a.active { border-bottom: 2px solid #38bdf8; padding-bottom: 2px; }
-    /* main */
     main { padding: 40px 0; min-height: 70vh; }
     .hero {
       background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
@@ -117,13 +114,23 @@
       margin-bottom: 14px;
     }
     .news-card h3 { font-size: 1.3rem; font-weight: 700; line-height: 1.4; margin-bottom: 10px; }
-    .news-card h3 a { color: #0f172a; text-decoration: none; }
+    .news-card h3 a { color: #0f172a; text-decoration: none; cursor: pointer; }
     .news-card h3 a:hover { color: #38bdf8; }
     .news-card p { color: #334155; font-size: 0.95rem; margin-bottom: 18px; }
     .news-card .meta { color: #64748b; font-size: 0.85rem; display: flex; gap: 16px; flex-wrap: wrap; }
-    .news-card .read-more { display: inline-block; margin-top: 12px; font-weight: 600; color: #0f172a; text-decoration: none; }
+    .news-card .read-more { display: inline-block; margin-top: 12px; font-weight: 600; color: #0f172a; text-decoration: none; cursor: pointer; }
     .news-card .read-more:hover { color: #38bdf8; }
-    /* ad slots */
+    .full-article {
+      display: none;
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid #e2e8f0;
+      color: #334155;
+      font-size: 0.95rem;
+      line-height: 1.7;
+    }
+    .full-article p { margin-bottom: 12px; }
+    .full-article .source-note { font-size: 0.85rem; color: #64748b; margin-top: 12px; font-style: italic; }
     .ad-container {
       margin: 32px 0;
       text-align: center;
@@ -139,7 +146,6 @@
       overflow: hidden;
     }
     .ad-container iframe { max-width: 100%; }
-    /* page content (about, contact, etc) */
     .page-card {
       background: white;
       border-radius: 24px;
@@ -153,7 +159,6 @@
     .page-card ul, .page-card ol { margin-left: 24px; margin-bottom: 20px; color: #334155; }
     .page-card li { margin-bottom: 6px; }
     .page-card hr { margin: 32px 0; border: 0; border-top: 1px solid #e2e8f0; }
-    /* contact form */
     .form-group { margin-bottom: 20px; }
     .form-group label { display: block; font-weight: 600; margin-bottom: 6px; font-size: 0.95rem; }
     .form-group input, .form-group textarea {
@@ -167,7 +172,6 @@
       transition: background 0.15s;
     }
     .btn:hover { background: #1e293b; }
-    /* footer */
     .site-footer {
       background: #0b1120; color: #94a3b8; padding: 32px 0; margin-top: 40px;
       border-top: 1px solid #1e293b;
@@ -180,7 +184,6 @@
     .footer-links a { color: #94a3b8; text-decoration: none; font-size: 0.95rem; }
     .footer-links a:hover { color: white; }
     .copyright { font-size: 0.9rem; }
-    /* loading state */
     .loading-spinner {
       text-align: center; padding: 40px; color: #64748b; font-size: 1.1rem;
       grid-column: 1 / -1;
@@ -189,7 +192,6 @@
       text-align: center; padding: 40px; color: #b91c1c; background: #fef2f2;
       border-radius: 12px; grid-column: 1 / -1;
     }
-    /* responsive */
     @media (max-width: 640px) {
       .hero h1 { font-size: 2rem; }
       .hero { padding: 32px 24px; }
@@ -200,7 +202,6 @@
   </style>
 </head>
 <body>
-  <!-- HEADER -->
   <header class="site-header">
     <div class="container header-inner">
       <div class="logo"><a href="index.html">Hack<span>Watch</span></a></div>
@@ -214,16 +215,14 @@
     </div>
   </header>
 
-  <!-- MAIN CONTENT (SPA style - show/hide pages) -->
   <main class="container">
-    <!-- HOME PAGE -->
     <div id="home-page">
       <div class="hero">
         <h1>Latest hacking incidents,<br>breaches &amp; cyber attacks</h1>
         <p>Real‑time coverage of global hacking events. Curated, verified, and updated daily.</p>
       </div>
 
-      <!-- AD SLOT 1: top of homepage after hero -->
+      <!-- SINGLE AD CONTAINER — matches Adsterra script's container ID -->
       <div class="ad-container" id="ad-top">
         <script async fetchpriority="high" data-cfasync="false" src="https://bicea.org/21/544c7968373b60222911cc0c1993be7f"></script>
         <div id="container-544c7968373b60222911cc0c1993be7f"></div>
@@ -231,18 +230,10 @@
 
       <div class="section-title"><span></span> Recent hacking news</div>
       <div class="news-grid" id="news-grid">
-        <!-- News cards are loaded dynamically from news.json -->
         <div class="loading-spinner">Loading latest hacking news…</div>
-      </div>
-
-      <!-- AD SLOT 2: below news grid -->
-      <div class="ad-container" id="ad-bottom">
-        <script async data-cfasync="false" src="https://bicea.org/21/544c7968373b60222911cc0c1993be7f"></script>
-        <div id="container-bottom-544c7968373b60222911cc0c1993be7f"></div>
       </div>
     </div>
 
-    <!-- ABOUT PAGE -->
     <div id="about-page" style="display:none;">
       <div class="page-card">
         <h1>About HackWatch</h1>
@@ -261,12 +252,10 @@
       </div>
     </div>
 
-    <!-- CONTACT PAGE -->
     <div id="contact-page" style="display:none;">
       <div class="page-card">
         <h1>Contact us</h1>
         <p>Have a tip about a hacking incident? Need to correct a story? Or just want to say hello? Use the form below or email us at <strong>tips@news-hack.onrender.com</strong>.</p>
-        <!-- Fix 5: This form still uses the demo alert. Replace with Formspree or mailto below -->
         <form id="contact-form" action="mailto:tips@news-hack.onrender.com" method="post" enctype="text/plain">
           <div class="form-group">
             <label for="name">Your name</label>
@@ -287,7 +276,6 @@
       </div>
     </div>
 
-    <!-- PRIVACY PAGE -->
     <div id="privacy-page" style="display:none;">
       <div class="page-card">
         <h1>Privacy Policy</h1>
@@ -297,7 +285,7 @@
         <ul>
           <li><strong>Voluntary contact:</strong> If you email us or use the contact form, we collect your name and email address solely to respond.</li>
           <li><strong>Anonymous analytics:</strong> We use a self‑hosted, cookie‑less analytics tool that records page views and referrers in aggregate. No IP addresses or personal identifiers are stored.</li>
-          <li><strong>Advertising cookies (Fix 7):</strong> Third-party ad partners (such as bicea.org) may set cookies or use similar technologies to serve and measure ads. These partners have their own privacy policies. We do not control their cookies. You can opt out via your browser settings or industry opt-out tools.</li>
+          <li><strong>Advertising cookies:</strong> Third-party ad partners (such as bicea.org) may set cookies or use similar technologies to serve and measure ads. These partners have their own privacy policies. We do not control their cookies. You can opt out via your browser settings or industry opt-out tools.</li>
         </ul>
         <h2>2. How we use your information</h2>
         <p>We use contact information only to reply to your inquiry. We never sell, rent, or share your data with third parties except when required by law.</p>
@@ -313,7 +301,6 @@
       </div>
     </div>
 
-    <!-- TERMS PAGE -->
     <div id="terms-page" style="display:none;">
       <div class="page-card">
         <h1>Terms of Use</h1>
@@ -338,7 +325,6 @@
     </div>
   </main>
 
-  <!-- FOOTER -->
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="copyright">© 2026 HackWatch — Global hacking news. All rights reserved.</div>
@@ -352,17 +338,8 @@
     </div>
   </footer>
 
-  <!-- AD SLOT 3: above the footer (appears on all pages since footer is shared) -->
-  <div class="container">
-    <div class="ad-container" id="ad-footer">
-      <script async data-cfasync="false" src="https://bicea.org/21/544c7968373b60222911cc0c1993be7f"></script>
-      <div id="container-footer-544c7968373b60222911cc0c1993be7f"></div>
-    </div>
-  </div>
-
   <script>
     (function() {
-      // ---------- PAGES CONFIG ----------
       const pages = ['home', 'about', 'contact', 'privacy', 'terms'];
       const pageMap = {
         home: 'index.html',
@@ -421,7 +398,6 @@
 
       window.addEventListener('popstate', showPageFromPath);
 
-      // ---------- DYNAMIC NEWS LOADING ----------
       let newsLoaded = false;
 
       async function loadNews() {
@@ -445,22 +421,34 @@
 
           grid.innerHTML = '';
 
-          newsItems.forEach(item => {
+          newsItems.forEach((item, idx) => {
             const card = document.createElement('div');
             card.className = 'news-card';
 
             const tag = item.source ? item.source.split('.')[0].toUpperCase() : 'CYBER';
             const dateStr = item.date || 'Recent';
+            const fullId = 'full-' + idx;
+
+            let fullContent = '';
+            if (item.description) {
+              fullContent += `<p>${item.description}</p>`;
+            } else {
+              fullContent += `<p>${item.title || 'No content available.'}</p>`;
+            }
+            fullContent += `<p class="source-note">Source: ${item.source || 'Unknown'} · ${dateStr}</p>`;
 
             card.innerHTML = `
               <div class="tag">${tag}</div>
-              <h3><a href="${item.link || '#'}" target="_blank" rel="noopener noreferrer">${item.title || 'Untitled'}</a></h3>
-              <p>${item.description ? item.description.substring(0, 160) + '…' : 'Click through to read the full article.'}</p>
+              <h3><a href="javascript:void(0)" onclick="toggleArticle('${fullId}')">${item.title || 'Untitled'}</a></h3>
+              <p>${item.description ? item.description.substring(0, 160) + '…' : 'Click to read more.'}</p>
               <div class="meta">
                 <span>${dateStr}</span>
                 <span>${item.source || 'Unknown'}</span>
               </div>
-              <a class="read-more" href="${item.link || '#'}" target="_blank" rel="noopener noreferrer">Read Full Article →</a>
+              <a class="read-more" href="javascript:void(0)" onclick="toggleArticle('${fullId}')">Read Full Article →</a>
+              <div class="full-article" id="${fullId}">
+                ${fullContent}
+              </div>
             `;
             grid.appendChild(card);
           });
@@ -478,6 +466,16 @@
         }
       }
 
+      window.toggleArticle = function(id) {
+        const el = document.getElementById(id);
+        if (!el) return;
+        if (el.style.display === 'block') {
+          el.style.display = 'none';
+        } else {
+          el.style.display = 'block';
+        }
+      };
+
       window.loadNews = loadNews;
 
       window.addEventListener('DOMContentLoaded', () => {
@@ -489,7 +487,6 @@
     })();
   </script>
 
-  <!-- JSON-LD structured data for SEO -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
