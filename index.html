@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HackWatch — Global hacking & cyber incidents</title>
+  <meta name="description" content="Latest hacking news, data breaches, ransomware, and cyber attacks worldwide. Stay informed with HackWatch.">
+  <meta name="keywords" content="hacking news, cyber attacks, data breach, ransomware, cybersecurity, latest hacks">
+  <meta name="author" content="HackWatch">
+  <link rel="canonical" href="https://hackwatch.example.com/">
+  <!-- Open Graph / SEO -->
+  <meta property="og:title" content="HackWatch — Global hacking & cyber incidents">
+  <meta property="og:description" content="Latest hacking news, data breaches, ransomware, and cyber attacks worldwide.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hackwatch.example.com/">
+  <meta property="og:image" content="https://hackwatch.example.com/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="HackWatch — Global hacking & cyber incidents">
+  <meta name="twitter:description" content="Latest hacking news, data breaches, ransomware, and cyber attacks worldwide.">
+  <!-- Sitemap reference (for crawlers) -->
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      background: #f8fafc;
+      color: #0f172a;
+      line-height: 1.6;
+    }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+    /* header */
+    .site-header {
+      background: #0b1120;
+      color: white;
+      padding: 16px 0;
+      border-bottom: 1px solid #1e293b;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .logo a {
+      font-size: 1.8rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      color: white;
+      text-decoration: none;
+    }
+    .logo span { color: #38bdf8; }
+    .nav {
+      display: flex;
+      gap: 28px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .nav a {
+      color: #cbd5e1;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.15s;
+      font-size: 1rem;
+    }
+    .nav a:hover, .nav a.active { color: white; }
+    .nav a.active { border-bottom: 2px solid #38bdf8; padding-bottom: 2px; }
+    /* main */
+    main { padding: 40px 0; min-height: 70vh; }
+    .hero {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      color: white;
+      border-radius: 24px;
+      padding: 48px 36px;
+      margin-bottom: 40px;
+      box-shadow: 0 20px 30px -10px rgba(0,0,0,0.3);
+    }
+    .hero h1 { font-size: 2.8rem; font-weight: 800; letter-spacing: -0.03em; line-height: 1.2; }
+    .hero p { font-size: 1.2rem; color: #94a3b8; max-width: 650px; margin-top: 12px; }
+    .section-title {
+      font-size: 1.8rem;
+      font-weight: 700;
+      margin-bottom: 24px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .section-title span { background: #38bdf8; width: 8px; height: 32px; border-radius: 4px; display: inline-block; }
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 28px;
+    }
+    .news-card {
+      background: white;
+      border-radius: 18px;
+      padding: 24px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.02), 0 1px 3px rgba(0,0,0,0.05);
+      border: 1px solid #e2e8f0;
+      transition: transform 0.1s, box-shadow 0.2s;
+    }
+    .news-card:hover { box-shadow: 0 12px 24px -8px rgba(0,0,0,0.1); transform: translateY(-2px); }
+    .news-card .tag {
+      display: inline-block;
+      background: #fee2e2;
+      color: #b91c1c;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      letter-spacing: 0.3px;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    .news-card h3 { font-size: 1.3rem; font-weight: 700; line-height: 1.4; margin-bottom: 10px; }
+    .news-card h3 a { color: #0f172a; text-decoration: none; }
+    .news-card h3 a:hover { color: #38bdf8; }
+    .news-card p { color: #334155; font-size: 0.95rem; margin-bottom: 18px; }
+    .news-card .meta { color: #64748b; font-size: 0.85rem; display: flex; gap: 16px; flex-wrap: wrap; }
+    .news-card .read-more { display: inline-block; margin-top: 12px; font-weight: 600; color: #0f172a; text-decoration: none; }
+    .news-card .read-more:hover { color: #38bdf8; }
+    /* page content (about, contact, etc) */
+    .page-card {
+      background: white;
+      border-radius: 24px;
+      padding: 40px;
+      border: 1px solid #e2e8f0;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.02);
+    }
+    .page-card h1 { font-size: 2.4rem; font-weight: 800; margin-bottom: 20px; letter-spacing: -0.02em; }
+    .page-card h2 { font-size: 1.5rem; margin-top: 32px; margin-bottom: 12px; font-weight: 600; }
+    .page-card p { color: #334155; margin-bottom: 16px; }
+    .page-card ul, .page-card ol { margin-left: 24px; margin-bottom: 20px; color: #334155; }
+    .page-card li { margin-bottom: 6px; }
+    .page-card hr { margin: 32px 0; border: 0; border-top: 1px solid #e2e8f0; }
+    /* contact form */
+    .form-group { margin-bottom: 20px; }
+    .form-group label { display: block; font-weight: 600; margin-bottom: 6px; font-size: 0.95rem; }
+    .form-group input, .form-group textarea {
+      width: 100%; padding: 12px 16px; border-radius: 12px; border: 1px solid #cbd5e1;
+      font-family: inherit; font-size: 1rem; background: #f8fafc; transition: border 0.15s;
+    }
+    .form-group input:focus, .form-group textarea:focus { outline: none; border-color: #38bdf8; box-shadow: 0 0 0 3px rgba(56,189,248,0.2); }
+    .btn {
+      background: #0f172a; color: white; border: none; padding: 14px 28px;
+      border-radius: 40px; font-weight: 600; font-size: 1rem; cursor: pointer;
+      transition: background 0.15s;
+    }
+    .btn:hover { background: #1e293b; }
+    /* footer */
+    .site-footer {
+      background: #0b1120; color: #94a3b8; padding: 32px 0; margin-top: 40px;
+      border-top: 1px solid #1e293b;
+    }
+    .footer-inner {
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;
+      gap: 16px;
+    }
+    .footer-links { display: flex; gap: 24px; flex-wrap: wrap; }
+    .footer-links a { color: #94a3b8; text-decoration: none; font-size: 0.95rem; }
+    .footer-links a:hover { color: white; }
+    .copyright { font-size: 0.9rem; }
+    /* loading state */
+    .loading-spinner {
+      text-align: center; padding: 40px; color: #64748b; font-size: 1.1rem;
+      grid-column: 1 / -1;
+    }
+    .error-message {
+      text-align: center; padding: 40px; color: #b91c1c; background: #fef2f2;
+      border-radius: 12px; grid-column: 1 / -1;
+    }
+    /* responsive */
+    @media (max-width: 640px) {
+      .hero h1 { font-size: 2rem; }
+      .hero { padding: 32px 24px; }
+      .page-card { padding: 24px; }
+      .header-inner { flex-direction: column; align-items: flex-start; }
+      .nav { gap: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo"><a href="index.html">Hack<span>Watch</span></a></div>
+      <nav class="nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT (SPA style - show/hide pages) -->
+  <main class="container">
+    <!-- HOME PAGE -->
+    <div id="home-page">
+      <div class="hero">
+        <h1>Latest hacking incidents,<br>breaches &amp; cyber attacks</h1>
+        <p>Real‑time coverage of global hacking events. Curated, verified, and updated daily.</p>
+      </div>
+      <div class="section-title"><span></span> Recent hacking news</div>
+      <div class="news-grid" id="news-grid">
+        <!-- News cards are loaded dynamically from news.json -->
+        <div class="loading-spinner">Loading latest hacking news…</div>
+      </div>
+    </div>
+
+    <!-- ABOUT PAGE -->
+    <div id="about-page" style="display:none;">
+      <div class="page-card">
+        <h1>About HackWatch</h1>
+        <p><strong>HackWatch</strong> is an independent news portal dedicated to tracking hacking incidents, data breaches, and cyber warfare across the globe. Founded in 2024, our mission is to provide accurate, timely, and contextual reporting on the threat landscape without fear or favor.</p>
+        <p>We aggregate intelligence from public disclosures, security researchers, and affected organizations, then verify and human‑curate every story. Our team includes former penetration testers, incident responders, and investigative journalists.</p>
+        <h2>Our principles</h2>
+        <ul>
+          <li><strong>Accuracy first:</strong> We cross‑check every claim and label unconfirmed reports clearly.</li>
+          <li><strong>No glorification:</strong> We report on hacks to inform and protect, not to encourage illegal activity.</li>
+          <li><strong>Privacy:</strong> We never publish personal data of victims or attackers unless it is already public and relevant to the story.</li>
+          <li><strong>Transparency:</strong> Correction requests are handled within 24 hours.</li>
+        </ul>
+        <h2>How we work</h2>
+        <p>Our newsroom monitors breach notification sites, dark‑web chatter (ethically), CVE feeds, and direct tips. Each story is reviewed by at least two editors before publication. We do not accept payment for coverage.</p>
+        <p>For more details, reach out via our <a href="contact.html">contact page</a>.</p>
+      </div>
+    </div>
+
+    <!-- CONTACT PAGE -->
+    <div id="contact-page" style="display:none;">
+      <div class="page-card">
+        <h1>Contact us</h1>
+        <p>Have a tip about a hacking incident? Need to correct a story? Or just want to say hello? Use the form below or email us at <strong>tips@hackwatch.example</strong> (PGP key available on request).</p>
+        <form id="contact-form" onsubmit="event.preventDefault(); alert('Demo: message not actually sent. Use real backend.');">
+          <div class="form-group">
+            <label for="name">Your name</label>
+            <input type="text" id="name" placeholder="Jane Doe" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email address</label>
+            <input type="email" id="email" placeholder="jane@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message / tip</label>
+            <textarea id="message" rows="5" placeholder="Describe the hacking incident, include links if possible." required></textarea>
+          </div>
+          <button type="submit" class="btn">Send message</button>
+        </form>
+        <hr>
+        <p><strong>Editorial office:</strong> 123 Cyber Lane, Nairobi, Kenya (virtual) · <strong>Response time:</strong> within 48 hours.</p>
+      </div>
+    </div>
+
+    <!-- PRIVACY PAGE -->
+    <div id="privacy-page" style="display:none;">
+      <div class="page-card">
+        <h1>Privacy Policy</h1>
+        <p><em>Last updated: 2 December 2026</em></p>
+        <p>HackWatch ("we", "us") respects your privacy. This policy explains what data we collect and how we use it.</p>
+        <h2>1. Information we collect</h2>
+        <ul>
+          <li><strong>Voluntary contact:</strong> If you email us or use the contact form, we collect your name and email address solely to respond.</li>
+          <li><strong>Anonymous analytics:</strong> We use a self‑hosted, cookie‑less analytics tool that records page views and referrers in aggregate. No IP addresses or personal identifiers are stored.</li>
+          <li><strong>No tracking cookies:</strong> We do not use advertising or third‑party tracking cookies.</li>
+        </ul>
+        <h2>2. How we use your information</h2>
+        <p>We use contact information only to reply to your inquiry. We never sell, rent, or share your data with third parties except when required by law.</p>
+        <h2>3. Data retention</h2>
+        <p>Contact emails are retained for 6 months, then permanently deleted. Aggregate analytics are stored indefinitely but contain no personal data.</p>
+        <h2>4. Your rights</h2>
+        <p>You may request a copy or deletion of any personal data we hold about you by contacting <strong>privacy@hackwatch.example</strong>.</p>
+        <h2>5. Third‑party links</h2>
+        <p>Our site may link to external news sources. We are not responsible for their privacy practices.</p>
+        <p>Questions? <a href="contact.html">Contact us</a>.</p>
+      </div>
+    </div>
+
+    <!-- TERMS PAGE -->
+    <div id="terms-page" style="display:none;">
+      <div class="page-card">
+        <h1>Terms of Use</h1>
+        <p><em>Effective: 2 December 2026</em></p>
+        <p>By accessing HackWatch, you agree to these terms. If you disagree, please do not use the site.</p>
+        <h2>1. Content and accuracy</h2>
+        <p>We report on hacking incidents based on public sources. While we strive for accuracy, we provide content "as is" without warranties. Use the information at your own risk.</p>
+        <h2>2. Acceptable use</h2>
+        <ul>
+          <li>You may not use this site to plan or encourage illegal hacking.</li>
+          <li>You may not scrape, republish, or redistribute our content without permission.</li>
+          <li>You may not attempt to breach our servers or interfere with normal operation.</li>
+        </ul>
+        <h2>3. Limitation of liability</h2>
+        <p>HackWatch and its contributors are not liable for any damages arising from the use of this site or reliance on its content.</p>
+        <h2>4. External links</h2>
+        <p>We link to third‑party sites for context. We do not endorse or control their content.</p>
+        <h2>5. Changes</h2>
+        <p>We may update these terms from time to time. Continued use constitutes acceptance of the new terms.</p>
+        <p>For questions, <a href="contact.html">contact us</a>.</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="copyright">© 2026 HackWatch — Global hacking news. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function() {
+      // ---------- PAGES CONFIG ----------
+      const pages = ['home', 'about', 'contact', 'privacy', 'terms'];
+      const pageMap = {
+        home: 'index.html',
+        about: 'about.html',
+        contact: 'contact.html',
+        privacy: 'privacy.html',
+        terms: 'terms.html'
+      };
+
+      function showPageFromPath() {
+        let path = window.location.pathname.split('/').pop() || 'index.html';
+        if (!path.endsWith('.html')) {
+          if (path === '' || path === '/') path = 'index.html';
+          else path = path + '.html';
+        }
+        let activePage = 'home';
+        if (path === 'about.html') activePage = 'about';
+        else if (path === 'contact.html') activePage = 'contact';
+        else if (path === 'privacy.html') activePage = 'privacy';
+        else if (path === 'terms.html') activePage = 'terms';
+        else if (path === 'index.html' || path === '') activePage = 'home';
+        else activePage = 'home';
+
+        pages.forEach(p => {
+          const el = document.getElementById(p + '-page');
+          if (el) el.style.display = 'none';
+        });
+        const activeEl = document.getElementById(activePage + '-page');
+        if (activeEl) activeEl.style.display = 'block';
+
+        document.querySelectorAll('.nav a').forEach(a => {
+          a.classList.remove('active');
+          if (a.getAttribute('href') === pageMap[activePage]) {
+            a.classList.add('active');
+          }
+        });
+        if (activePage === 'home' && (path === 'index.html' || path === '')) {
+          document.querySelector('.nav a[href="index.html"]').classList.add('active');
+        }
+
+        if (activePage === 'home' && typeof window.loadNews === 'function') {
+          window.loadNews();
+        }
+      }
+
+      document.querySelectorAll('.nav a, .footer-links a').forEach(link => {
+        const href = link.getAttribute('href');
+        if (href && href.endsWith('.html') && href !== '#') {
+          link.addEventListener('click', function(e) {
+            e.preventDefault();
+            window.history.pushState({}, '', href);
+            showPageFromPath();
+          });
+        }
+      });
+
+      window.addEventListener('popstate', showPageFromPath);
+
+      // ---------- DYNAMIC NEWS LOADING ----------
+      let newsLoaded = false;
+
+      async function loadNews() {
+        const grid = document.getElementById('news-grid');
+        if (!grid) return;
+
+        if (!newsLoaded) {
+          grid.innerHTML = '<div class="loading-spinner">Loading latest hacking news…</div>';
+        }
+
+        try {
+          const response = await fetch('news.json?t=' + Date.now());
+          if (!response.ok) {
+            throw new Error(`HTTP ${response.status}: news.json not found. Run the GitHub Action first.`);
+          }
+          const newsItems = await response.json();
+
+          if (!Array.isArray(newsItems) || newsItems.length === 0) {
+            throw new Error('news.json is empty or malformed.');
+          }
+
+          grid.innerHTML = '';
+
+          newsItems.forEach(item => {
+            const card = document.createElement('div');
+            card.className = 'news-card';
+
+            const tag = item.source ? item.source.split('.')[0].toUpperCase() : 'CYBER';
+            const dateStr = item.date || 'Recent';
+
+            card.innerHTML = `
+              <div class="tag">${tag}</div>
+              <h3><a href="${item.link || '#'}" target="_blank" rel="noopener noreferrer">${item.title || 'Untitled'}</a></h3>
+              <p>${item.description ? item.description.substring(0, 160) + '…' : 'Click through to read the full article.'}</p>
+              <div class="meta">
+                <span>${dateStr}</span>
+                <span>${item.source || 'Unknown'}</span>
+              </div>
+              <a class="read-more" href="${item.link || '#'}" target="_blank" rel="noopener noreferrer">Read Full Article →</a>
+            `;
+            grid.appendChild(card);
+          });
+
+          newsLoaded = true;
+        } catch (error) {
+          console.error('Error loading news:', error);
+          grid.innerHTML = `
+            <div class="error-message">
+              <strong>⚠️ Could not load news.</strong><br>
+              ${error.message}<br><br>
+              <em>If you are the site owner, make sure the GitHub Action has run and created <code>news.json</code> in the same folder as this file.</em>
+            </div>
+          `;
+        }
+      }
+
+      window.loadNews = loadNews;
+
+      window.addEventListener('DOMContentLoaded', () => {
+        showPageFromPath();
+        if (document.getElementById('home-page').style.display !== 'none') {
+          loadNews();
+        }
+      });
+    })();
+  </script>
+
+  <!-- JSON-LD structured data for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "HackWatch",
+    "url": "https://hackwatch.example.com/",
+    "description": "Latest hacking news, data breaches, ransomware, and cyber attacks worldwide.",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://hackwatch.example.com/search?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+</body>
+</html>

@@ -1,0 +1,1542 @@
+[
+  {
+    "title": "NSA Urges Immediate Shift to Post-Quantum Cryptography to Protect National Security Systems",
+    "link": "https://cybersecuritynews.com/nsa-post-quantum-cryptography/",
+    "source": "cybersecuritynews.com",
+    "date": "Wed, 02 Dec 2026 17:40:26 +0000",
+    "description": "The U.S. National Security Agency is urging owners, operators, and vendors of National Security Systems (NSS) to speed up their move to post-quantum cryptography (PQC). In a December 1 cybersecurity a"
+  },
+  {
+    "title": "Google Strengthens Android 17 to Protect Phones From Unsafe Wi-Fi and USB Threats",
+    "link": "https://cybersecuritynews.com/android-17-security-updates/",
+    "source": "cybersecuritynews.com",
+    "date": "Wed, 02 Dec 2026 17:04:42 +0000",
+    "description": "Google began rolling out the Android 17 December update on December 1, giving users separate controls to stop their phones from automatically rejoining unsecured Wi-Fi networks and to block new USB da"
+  },
+  {
+    "title": "Django4Shell High-Severity Flaw Could Let Hackers Execute Malicious Code on Web Servers",
+    "link": "https://cybersecuritynews.com/django4shell-vulnerability/",
+    "source": "cybersecuritynews.com",
+    "date": "Wed, 02 Dec 2026 16:52:03 +0000",
+    "description": "Django released security updates on December 2, 2026, to fix a high-severity flaw that could let attackers run malicious code on web servers using the Python framework. The vulnerability, known as Dja"
+  },
+  {
+    "title": "How to Save 450 Analyst Hours per 1,000 Alerts: A Guide to Building a Stronger SOC in 2027",
+    "link": "https://cybersecuritynews.com/how-to-save-450-analyst-hours-per-1000-alerts-a-guide-to-building-a-stronger-soc-in-2027/",
+    "source": "cybersecuritynews.com",
+    "date": "Wed, 02 Dec 2026 16:02:58 +0000",
+    "description": "If your SOC suddenly had 450 extra analyst hours, where would you invest them? In threat hunting? Improving detection coverage? Investigating sophisticated attacks that rarely receive enough attention"
+  },
+  {
+    "title": "Node.js Issues Security Alert Over High-Severity Flaws Affecting Three Major Versions",
+    "link": "https://cybersecuritynews.com/node-js-issues-security-alert/",
+    "source": "cybersecuritynews.com",
+    "date": "Wed, 02 Dec 2026 15:56:29 +0000",
+    "description": "The Node.js project has issued a security alert for its 26.x, 24.x, and 22.x release lines. Maintainers plan to publish updates on or shortly after Wednesday, December 9, 2026. The advance security no"
+  },
+  {
+    "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+    "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+    "source": "feeds.feedburner.com",
+    "date": "Wed, 02 Dec 2026 21:00:43 +0530",
+    "description": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them.\n\nThey sit among 85 f"
+  },
+  {
+    "title": "Lawmakers Probe Data Security at ID Verification Firms",
+    "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+    "source": "krebsonsecurity.com",
+    "date": "Wed, 02 Dec 2026 15:17:48 +0000",
+    "description": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital sc"
+  },
+  {
+    "title": "Java4Shell (CVE-2026-114938): what security teams need to check right now",
+    "link": "https://securityaffairs.com/204548/security/java4shell-cve-2026-114938-what-security-teams-need-to-check-right-now.html",
+    "source": "securityaffairs.com",
+    "date": "Wed, 02 Dec 2026 15:04:57 +0000",
+    "description": "Java4Shell exposes OpenJDK runtimes to remote code execution, putting applications like Jenkins and Confluence at risk. Security teams know which versions of Jenkins and Confluence they run. But do th"
+  },
+  {
+    "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+    "link": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+    "source": "feeds.feedburner.com",
+    "date": "Wed, 02 Dec 2026 20:27:04 +0530",
+    "description": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker t"
+  },
+  {
+    "title": "MCP OAuth Flaws Could Let Hackers Hijack AI-Connected Accounts With One Click",
+    "link": "https://cybersecuritynews.com/mcp-oauth-flaws/",
+    "source": "cybersecuritynews.com",
+    "date": "Wed, 02 Dec 2026 14:52:59 +0000",
+    "description": "Security flaws in three major online services could have let attackers gain access to AI-connected accounts after a signed-in user clicked a single malicious link. The findings cover a cloud collabora"
+  },
+  {
+    "title": "Artex Flaw Turns Websites into Platforms for Attacker Commands",
+    "link": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
+    "source": "darkreading.com",
+    "date": "Wed, 02 Dec 2026 14:46:10 GMT",
+    "description": "A prompt-injection vulnerability in the AI penetration testing tool enables the execution of shell commands through malicious instructions on a website."
+  },
+  {
+    "title": "WhatsApp starts logging out iPhone users on older iOS versions",
+    "link": "https://www.helpnetsecurity.com/2026/12/02/whatsapp-ios-update-iphone-malware/",
+    "source": "helpnetsecurity.com",
+    "date": "Wed, 02 Dec 2026 14:42:58 +0000",
+    "description": "Opening an infected website is enough to compromise an iPhone running an older version of iOS, with no app download or extra click needed, WhatsApp warned. The Meta-owned service says it is taking &#8"
+  },
+  {
+    "title": "Critical Gemini CLI Vulnerability Lets Hackers Run Malicious Commands Without Login",
+    "link": "https://cybersecuritynews.com/gemini-cli-security-flaw/",
+    "source": "cybersecuritynews.com",
+    "date": "Wed, 02 Dec 2026 14:34:46 +0000",
+    "description": "A critical vulnerability in Google Gemini CLI’s automated GitHub Actions workflows could let remote attackers execute commands and read sensitive files through crafted GitHub issue text. Tracked as CV"
+  },
+  {
+    "title": "Rapid7 Named a Leader in the 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
+    "link": "https://www.rapid7.com/blog/post/so-rapid7-named-leader-2026-gartner-magic-quadrant-integrated-security-operations-center-systems-isocs",
+    "source": "rapid7.com",
+    "date": "Wed, 02 Dec 2026 14:31:13 GMT",
+    "description": "Lisa Washburn is Senior Director, Product Management at Rapid7.We’re proud to share that Rapid7 has been named a Leader in the inaugural 2026 Gartner® Magic Quadrant™ for Integrated Security Operation"
+  },
+  {
+    "title": "FBI Warns Fake European Investors Are Stealing Cryptocurrency From US Tech Startups",
+    "link": "https://cybersecuritynews.com/fbi-warns-fake-european-investors/",
+    "source": "cybersecuritynews.com",
+    "date": "Wed, 02 Dec 2026 14:23:22 +0000",
+    "description": "The FBI is warning U.S. technology startups about scammers posing as European venture capitalists to steal cryptocurrency. In a December 1 public advisory, the bureau said the impostors find targets t"
+  },
+  {
+    "title": "LABScon26 Replay | Chips on the Move: Export Controls, Evasion, and the Race for Compute",
+    "link": "https://www.sentinelone.com/labs/labscon26-replay-chips-on-the-move-export-controls-evasion-and-the-race-for-compute/",
+    "source": "sentinelone.com",
+    "date": "Wed, 02 Dec 2026 14:00:03 +0000",
+    "description": "Melissa Griffith asks when diverted chips become a strategic threat, contrasting drone parts in Ukraine with the uncertain flow of AI compute into China."
+  },
+  {
+    "title": "WardenStealer Malware Targets ChatGPT and Claude Tokens as Stolen AI Access Goes on Sale",
+    "link": "https://cybersecuritynews.com/wardenstealer-malware/",
+    "source": "cybersecuritynews.com",
+    "date": "Wed, 02 Dec 2026 13:48:26 +0000",
+    "description": "WardenStealer, a Windows information stealer written in Rust, is collecting login tokens, session cookies, and API keys tied to ChatGPT, Claude, and other AI tools. The stolen data can give criminals "
+  },
+  {
+    "title": "Google Introduces New Android Protection to Stop Hackers From Exploiting Phone Calls",
+    "link": "https://cybersecuritynews.com/google-introduces-new-android-protection/",
+    "source": "cybersecuritynews.com",
+    "date": "Wed, 02 Dec 2026 13:45:27 +0000",
+    "description": "Google is adding a new safeguard to Android 17 that blocks access to Developer options during calls with unknown contacts. Announced on December 1 as part of the December 2026 Android update. The chan"
+  },
+  {
+    "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+    "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+    "source": "feeds.feedburner.com",
+    "date": "Wed, 02 Dec 2026 19:00:23 +0530",
+    "description": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execu"
+  },
+  {
+    "title": "Novee infrastructure pentesting maps whether an attacker can reach your crown jewels",
+    "link": "https://www.helpnetsecurity.com/2026/12/02/novee-infrastructure-pentesting/",
+    "source": "helpnetsecurity.com",
+    "date": "Wed, 02 Dec 2026 13:00:23 +0000",
+    "description": "Novee has launched Infrastructure Pentesting in early access, extending its proven offensive AI capabilities to internal networks and Active Directory. Starting from an assumed breach, it proves how f"
+  },
+  {
+    "title": "Google Rolls Out New Android Security Features to Block Scam Calls and Social Engineering Attacks",
+    "link": "https://gbhackers.com/google-rolls-out-new-android-security-features/",
+    "source": "gbhackers.com",
+    "date": "Wed, 02 Dec 2026 12:57:17 +0000",
+    "description": "Google announced new security features for Android that enhance scam detection and prevent users from enabling developer options while on calls with unknown contacts. The update also gives people at r"
+  },
+  {
+    "title": "One Malicious Link Could Give Hackers Control of Your AI-Connected Accounts",
+    "link": "https://gbhackers.com/malicious-link-attacks/",
+    "source": "gbhackers.com",
+    "date": "Wed, 02 Dec 2026 12:57:02 +0000",
+    "description": "A flaws in the Model Context Protocol (MCP) servers of three major online services: a social network, a payment platform, and a cloud collaboration provider. Together these services serve hundreds of "
+  },
+  {
+    "title": "TZRat Bypasses Android Protections to Spy on Users",
+    "link": "https://securityaffairs.com/204523/malware/tzrat-bypasses-android-protections-to-spy-on-users.html",
+    "source": "securityaffairs.com",
+    "date": "Wed, 02 Dec 2026 12:48:31 +0000",
+    "description": "TZRat Android malware hijacks phones, steals credentials and secretly streams victims’ screens, bypassing Android security protections. ESET researchers have identified a new Android malware family ca"
+  },
+  {
+    "title": "HPE strengthens sovereign cloud recovery with a cyber vault and threat detection",
+    "link": "https://www.helpnetsecurity.com/2026/12/02/hpe-sovereign-cloud-capabilities/",
+    "source": "helpnetsecurity.com",
+    "date": "Wed, 02 Dec 2026 12:46:44 +0000",
+    "description": "HPE has announced new sovereign cloud capabilities that give regulated enterprises, government agencies, and service providers greater control over workload placement, infrastructure management, and d"
+  },
+  {
+    "title": "AI models crack AISI’s hardened cyber range, NCSC urges orgs to revisit risk assessments",
+    "link": "https://www.helpnetsecurity.com/2026/12/02/ai-models-crack-aisis-hardened-cyber-range/",
+    "source": "helpnetsecurity.com",
+    "date": "Wed, 02 Dec 2026 12:31:17 +0000",
+    "description": "Two OpenAI models autonomously compromised Zero Energy, a hardened simulated enterprise network with no planted attack path, the UK AI Security Institute (AISI) revealed on Tuesday. Both GPT-6.2 Astra"
+  },
+  {
+    "title": "Oscilar Agentic Intelligence brings AI agent detection to real-time risk decisions",
+    "link": "https://www.helpnetsecurity.com/2026/12/02/oscilar-agentic-intelligence/",
+    "source": "helpnetsecurity.com",
+    "date": "Wed, 02 Dec 2026 12:27:54 +0000",
+    "description": "Oscilar has announced Agentic Intelligence, a new product family designed to support Know Your Agent (KYA), an emerging practice in financial risk management. Its first capability, available now, dete"
+  },
+  {
+    "title": "FBI Warns Fake Investors Are Draining Cryptocurrency Wallets of US Tech Startups",
+    "link": "https://gbhackers.com/us-tech-startups/",
+    "source": "gbhackers.com",
+    "date": "Wed, 02 Dec 2026 12:19:35 +0000",
+    "description": "The FBI has warned that criminals posing as European venture capitalists are targeting US technology startups. They use a long, convincing negotiation to trick founders into handing over cryptocurrenc"
+  },
+  {
+    "title": "Anaconda Vulnerability Remediation tests Python security fixes in customer environments",
+    "link": "https://www.helpnetsecurity.com/2026/12/02/anaconda-vulnerability-remediation/",
+    "source": "helpnetsecurity.com",
+    "date": "Wed, 02 Dec 2026 12:17:37 +0000",
+    "description": "Anaconda has announced Anaconda Vulnerability Remediation, an on-demand, expert-backed service that helps enterprises patch and fix bespoke vulnerabilities in the Python package versions they use, inc"
+  },
+  {
+    "title": "NCSC advises urgent action on migration to post-quantum cryptography",
+    "link": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+    "source": "ncsc.gov.uk",
+    "date": "Wed, 02 Dec 2026 12:00:00 +0000",
+    "description": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition."
+  },
+  {
+    "title": "Outsourced IT? Make Cyber Essentials easier",
+    "link": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
+    "source": "ncsc.gov.uk",
+    "date": "Wed, 02 Dec 2026 12:00:00 +0000",
+    "description": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials."
+  },
+  {
+    "title": "WardenStealer Malware Steals AI Credentials to Enable Account Hijacking",
+    "link": "https://gbhackers.com/wardenstealer-malware/",
+    "source": "gbhackers.com",
+    "date": "Wed, 02 Dec 2026 11:44:20 +0000",
+    "description": "A new Rust-based Windows infostealer called WardenStealer targets credentials and session material behind popular AI platforms. It was first observed in November 2026, and reporting ties active infect"
+  },
+  {
+    "title": "AWS Greenlight uses math to stop AI agents from breaking company rules",
+    "link": "https://www.helpnetsecurity.com/2026/12/02/aws-greenlight-automated-reasoning-service/",
+    "source": "helpnetsecurity.com",
+    "date": "Wed, 02 Dec 2026 11:40:30 +0000",
+    "description": "AWS Greenlight, an automated reasoning service available in preview, lets organizations set rules for what their AI agents can do. The service checks each tool call against approved policies and block"
+  },
+  {
+    "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+    "link": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+    "source": "feeds.feedburner.com",
+    "date": "Wed, 02 Dec 2026 17:00:00 +0530",
+    "description": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to "
+  },
+  {
+    "title": "AI agents in penetration tests keep stumbling at the same spot",
+    "link": "https://www.helpnetsecurity.com/2026/12/02/ai-agents-penetration-testing-review/",
+    "source": "helpnetsecurity.com",
+    "date": "Wed, 02 Dec 2026 10:46:00 +0000",
+    "description": "AI agents that run penetration tests on their own often lose track of assets, identities, credentials, sessions, routes and authorization once an attack has to move from one stage to the next, accordi"
+  },
+  {
+    "title": "Untrusted Email to Browser Authority: Calendar Forgery and Stored XSS in Zimbra (Part 2)",
+    "link": "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2",
+    "source": "rapid7.com",
+    "date": "Wed, 02 Dec 2026 10:18:44 GMT",
+    "description": "OverviewRapid7 reported more than 80 vulnerabilities during its assessment of Zimbra Collaboration Suite (ZCS). We are publishing the research as a four-part blog series because the findings have diff"
+  },
+  {
+    "title": "Ghana ‘s Central Bank Rations Cash as “Agent Swarm” Attacks Hit Banks",
+    "link": "https://securityaffairs.com/204511/security/ghanas-central-bank-rations-cash-as-agent-swarm-attacks-hit-banks.html",
+    "source": "securityaffairs.com",
+    "date": "Wed, 02 Dec 2026 10:07:32 +0000",
+    "description": "Ghana limited bank and mobile money withdrawals after cyberattacks. Officials suspect &#8220;agent swarm&#8221; attacks using many AI agents. Ghana &#8216;s central bank has temporarily limited how mu"
+  },
+  {
+    "title": "US startups chasing funding are lured to Europe and robbed of crypto",
+    "link": "https://www.helpnetsecurity.com/2026/12/02/fbi-tech-startup-investment-fraud/",
+    "source": "helpnetsecurity.com",
+    "date": "Wed, 02 Dec 2026 09:56:51 +0000",
+    "description": "Criminals posing as European venture capitalists are targeting US tech startups with months-long investment talks that end in stolen cryptocurrency, the FBI has warned. The impostors use public inform"
+  },
+  {
+    "title": "BreachForums Hacked by Rival Forum, Exposing 711,500 Email Addresses, Password Hashes and Private Messages",
+    "link": "https://gbhackers.com/breachforums-hacked-by-rival-forum/",
+    "source": "gbhackers.com",
+    "date": "Wed, 02 Dec 2026 09:54:27 +0000",
+    "description": "A rival hacking forum breached a recent incarnation of BreachForums in December 2026. It published its data online, exposing approximately 711,500 unique email addresses. Have I Been Pwned added the i"
+  },
+  {
+    "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+    "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+    "source": "feeds.feedburner.com",
+    "date": "Wed, 02 Dec 2026 14:56:17 +0530",
+    "description": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server."
+  },
+  {
+    "title": "OpenSSL 4.1.1 Released With Fixes for 16 Vulnerabilities, Including TLS Verification Bypass and Buffer Overflow",
+    "link": "https://gbhackers.com/openssl-4-1-1-released/",
+    "source": "gbhackers.com",
+    "date": "Wed, 02 Dec 2026 09:23:45 +0000",
+    "description": "The OpenSSL Project released version 4.1.1 on December 1, 2026, addressing 16 vulnerabilities related to TLS, QUIC, certificate handling, and authenticated encryption. The highest severity rating in t"
+  },
+  {
+    "title": "OpenAI and AWS Bring GPT-6 Cyber to Amazon Bedrock to Detect and Fix Security Vulnerabilities",
+    "link": "https://gbhackers.com/openai-and-aws-bring-gpt-6-cyber/",
+    "source": "gbhackers.com",
+    "date": "Wed, 02 Dec 2026 09:13:04 +0000",
+    "description": "OpenAI and Amazon Web Services have expanded their partnership to introduce GPT-6 Cyber on Amazon Bedrock. This new model will provide eligible enterprises with tools to identify software vulnerabilit"
+  },
+  {
+    "title": "Android’s strictest security mode gets a three-hour timeout",
+    "link": "https://www.helpnetsecurity.com/2026/12/02/android-advanced-protection-features-update/",
+    "source": "helpnetsecurity.com",
+    "date": "Wed, 02 Dec 2026 08:55:47 +0000",
+    "description": "Google is updating Advanced Protection on Android with a three-hour pause and support for managed devices. The changes are rolling out to Android 17 devices that receive the December quarterly platfor"
+  },
+  {
+    "title": "CISA Warns of Critical Rejetto HFS Vulnerability Exploited in Attacks Targeting Check Point Servers",
+    "link": "https://gbhackers.com/cisa-warns-of-critical-rejetto-hfs-vulnerability/",
+    "source": "gbhackers.com",
+    "date": "Wed, 02 Dec 2026 08:51:28 +0000",
+    "description": "CISA added a critical Rejetto HTTP File Server vulnerability to its Known Exploited Vulnerabilities catalog on November 30, 2026, giving federal civilian agencies until December 3 to remediate it. The"
+  },
+  {
+    "title": "Hackers Can Secretly Control Your Browser and Steal Passwords Without You Knowing",
+    "link": "https://gbhackers.com/browser-security-risks/",
+    "source": "gbhackers.com",
+    "date": "Wed, 02 Dec 2026 08:33:29 +0000",
+    "description": "A malware family called PavokwiLoader lets attackers run a victim&#8217;s own logged-in browser on a hidden desktop. At the same time, a companion stealer pulls saved passwords and cookies. Malbear La"
+  },
+  {
+    "title": "GreedyRat Malware Uses Android TV Boxes for Proxy Fraud and Cloud Phone Farms",
+    "link": "https://securityaffairs.com/204483/malware/greedyrat-malware-uses-android-tv-boxes-for-proxy-fraud-and-cloud-phone-farms.html",
+    "source": "securityaffairs.com",
+    "date": "Wed, 02 Dec 2026 08:15:45 +0000",
+    "description": "GreedyRat infects Android TV boxes to resell bandwidth, run proxy networks and create virtual phones for online fraud and cybercrime. A botnet called GreedyRat has been taking over cheap Android TV bo"
+  },
+  {
+    "title": "FlyLegit Botnet Spreads Through Weak Passwords to Hijack Linux Servers",
+    "link": "https://gbhackers.com/flylegit-botnet-targets-linux/",
+    "source": "gbhackers.com",
+    "date": "Wed, 02 Dec 2026 08:11:20 +0000",
+    "description": "A new DDoS-for-hire botnet called FlyLegit is compromising Linux servers and IoT devices through weak Telnet credentials and flaws in old routers. The name comes from the attackers&#8217; Telegram gro"
+  },
+  {
+    "title": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
+    "link": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
+    "source": "darkreading.com",
+    "date": "Wed, 02 Dec 2026 07:00:00 GMT",
+    "description": "Fraudsters used an insecure application process to claim nearly half of all accounts for young adults on one Social Security program."
+  },
+  {
+    "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+    "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+    "source": "feeds.feedburner.com",
+    "date": "Wed, 02 Dec 2026 11:52:12 +0530",
+    "description": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing plat"
+  },
+  {
+    "title": "How CrowdStrike SafeMind Decision Models Catch Malicious Prompts at Scale",
+    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-safemind-decision-models-catch-malicious-prompts/",
+    "source": "crowdstrike.com",
+    "date": "Dec 02, 2026 00:00:00-0600",
+    "description": ""
+  },
+  {
+    "title": "Canada Spots AI Threats to Government Networks",
+    "link": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
+    "source": "darkreading.com",
+    "date": "Tue, 01 Dec 2026 21:33:10 GMT",
+    "description": "Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries."
+  },
+  {
+    "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+    "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
+    "source": "darkreading.com",
+    "date": "Tue, 01 Dec 2026 21:09:18 GMT",
+    "description": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers."
+  },
+  {
+    "title": "Japan’s Energy Firm JERA Reports Data Breach, Investigates Exposure of Business Information",
+    "link": "https://securityaffairs.com/204464/cyber-crime/japans-energy-firm-jera-reports-data-breach-investigates-exposure-of-business-information.html",
+    "source": "securityaffairs.com",
+    "date": "Tue, 01 Dec 2026 20:30:39 +0000",
+    "description": "JERA investigates a data breach that may expose business contacts and email addresses, but reports no impact on power plant operations. JERA, Japan’s largest power generator, says unauthorised access "
+  },
+  {
+    "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+    "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+    "source": "feeds.feedburner.com",
+    "date": "Tue, 01 Dec 2026 22:20:26 +0530",
+    "description": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of t"
+  },
+  {
+    "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+    "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+    "source": "feeds.feedburner.com",
+    "date": "Tue, 01 Dec 2026 22:01:45 +0530",
+    "description": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on "
+  },
+  {
+    "title": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems",
+    "link": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
+    "source": "darkreading.com",
+    "date": "Tue, 01 Dec 2026 15:42:30 GMT",
+    "description": "CyberAv3ngers has shifted attack operations from defacements of industrial displays to taking control of OT systems running PLCs from various vendors."
+  },
+  {
+    "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+    "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+    "source": "feeds.feedburner.com",
+    "date": "Tue, 01 Dec 2026 21:10:23 +0530",
+    "description": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reac"
+  },
+  {
+    "title": "Anthropic Claude Discovers New Weaknesses in Lattice Cryptography",
+    "link": "https://securityaffairs.com/204448/ai/anthropic-claude-discovers-new-weaknesses-in-lattice-cryptography.html",
+    "source": "securityaffairs.com",
+    "date": "Tue, 01 Dec 2026 15:23:43 +0000",
+    "description": "Anthropic &#8216;s AI finds theoretical weaknesses in lattice cryptography, but current post-quantum encryption remains safe. Anthropic has published four theoretical papers on lattice cryptography, a"
+  },
+  {
+    "title": "U.S. CISA adds Rejetto HTTP File Server and TYPO3 CMS flaws to its Known Exploited Vulnerabilities catalog",
+    "link": "https://securityaffairs.com/204439/security/u-s-cisa-adds-rejetto-http-file-server-and-typo3-cms-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+    "source": "securityaffairs.com",
+    "date": "Tue, 01 Dec 2026 14:38:37 +0000",
+    "description": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds HTTP File Server and TYPO3 CMS flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Securit"
+  },
+  {
+    "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+    "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+    "source": "feeds.feedburner.com",
+    "date": "Tue, 01 Dec 2026 18:06:27 +0530",
+    "description": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser"
+  },
+  {
+    "title": "Canada Detects Intrusions Likely Driven by AI Tools",
+    "link": "https://securityaffairs.com/204416/hacking/canada-detects-intrusions-likely-driven-by-ai-tools.html",
+    "source": "securityaffairs.com",
+    "date": "Tue, 01 Dec 2026 12:08:22 +0000",
+    "description": "Canada detected network intrusions likely using AI tools. A breach also hit its military and strategic export permit system. The Government of Canada has spent the past several weeks dealing with unau"
+  },
+  {
+    "title": "A major step change in AI's offensive cyber capability demands a response",
+    "link": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+    "source": "ncsc.gov.uk",
+    "date": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "description": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations."
+  },
+  {
+    "title": "NCSC statement on recent post-quantum cryptography research",
+    "link": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+    "source": "ncsc.gov.uk",
+    "date": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "description": "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum "
+  },
+  {
+    "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
+    "link": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
+    "source": "feeds.feedburner.com",
+    "date": "Tue, 01 Dec 2026 17:03:30 +0530",
+    "description": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses.\n\nSecurity leader"
+  },
+  {
+    "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+    "link": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+    "source": "feeds.feedburner.com",
+    "date": "Tue, 01 Dec 2026 15:53:27 +0530",
+    "description": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack.\n\nIn "
+  },
+  {
+    "title": "UltraMob: Italian Spyware That Got Onto Apple’s App Store",
+    "link": "https://securityaffairs.com/204381/malware/ultramob-italian-spyware-that-got-onto-apples-app-store.html",
+    "source": "securityaffairs.com",
+    "date": "Tue, 01 Dec 2026 10:22:49 +0000",
+    "description": "A little-known Italian firm put spyware on Apple&#8217;s App Store. It could record audio, track users and, on some iPhones, read WhatsApp. UltraMob spyware remained on Apple&#8217;s App Store for abo"
+  },
+  {
+    "title": "Exploits and vulnerabilities in Q3 2026",
+    "link": "https://securelist.com/vulnerabilities-and-exploits-in-q3-2026/122124/",
+    "source": "securelist.com",
+    "date": "Tue, 01 Dec 2026 10:00:35 +0000",
+    "description": "This report covers statistics on vulnerabilities, exploits, and C2 frameworks in Q3 2026. We continue to describe noteworthy vulnerabilities observed during the quarter, including issues in AI tools."
+  },
+  {
+    "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+    "link": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+    "source": "feeds.feedburner.com",
+    "date": "Tue, 01 Dec 2026 15:07:01 +0530",
+    "description": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus.\n\nAccording to a joint investigation by "
+  },
+  {
+    "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+    "link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+    "source": "feeds.feedburner.com",
+    "date": "Tue, 01 Dec 2026 13:08:25 +0530",
+    "description": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday."
+  },
+  {
+    "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+    "link": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+    "source": "feeds.feedburner.com",
+    "date": "Tue, 01 Dec 2026 11:56:48 +0530",
+    "description": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involv"
+  },
+  {
+    "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+    "link": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+    "source": "feeds.feedburner.com",
+    "date": "Tue, 01 Dec 2026 11:50:22 +0530",
+    "description": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress.\n\nThe vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS sco"
+  },
+  {
+    "title": "CrowdStrike Secures AI Agents and the AWS Workloads Behind Them",
+    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-secures-ai-agents-and-aws-workloads/",
+    "source": "crowdstrike.com",
+    "date": "Dec 01, 2026 00:00:00-0600",
+    "description": ""
+  },
+  {
+    "title": "Inside the Agents of Chaos Challenge: Winners, Insights, and Lessons Learned",
+    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-agents-of-chaos-challenge-winners-and-findings/",
+    "source": "crowdstrike.com",
+    "date": "Dec 01, 2026 00:00:00-0600",
+    "description": ""
+  },
+  {
+    "title": "How Session Token Theft Works and How CrowdStrike Stops It",
+    "link": "https://www.crowdstrike.com/en-us/blog/how-session-token-theft-works-how-crowdstrike-stops-it/",
+    "source": "crowdstrike.com",
+    "date": "Dec 01, 2026 00:00:00-0600",
+    "description": ""
+  },
+  {
+    "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+    "link": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+    "source": "feeds.feedburner.com",
+    "date": "Tue, 01 Dec 2026 10:57:31 +0530",
+    "description": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) model"
+  },
+  {
+    "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+    "source": "feeds.feedburner.com",
+    "date": "Tue, 01 Dec 2026 10:40:24 +0530",
+    "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) cata"
+  },
+  {
+    "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+    "link": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+    "source": "feeds.feedburner.com",
+    "date": "Tue, 01 Dec 2026 07:59:47 +0530",
+    "description": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, th"
+  },
+  {
+    "title": "737,793 Payment Cards Found on Server Linked to AI-Assisted Attacks",
+    "link": "https://securityaffairs.com/204347/cyber-crime/737793-payment-cards-found-on-server-linked-to-ai-assisted-attacks.html",
+    "source": "securityaffairs.com",
+    "date": "Mon, 30 Nov 2026 23:33:41 +0000",
+    "description": "SOCRadar uncovered an AI-assisted campaign that compromised payment processors and exposed 737,793 payment cards, including cards with CVVs. An exposed attacker server revealed payment cards stolen fr"
+  },
+  {
+    "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
+    "link": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
+    "source": "darkreading.com",
+    "date": "Mon, 30 Nov 2026 23:02:20 GMT",
+    "description": "The Proofpoint-Varonis combination pairs email and data security to control what AI agents can reach. Analysts say the &quot;intent-based&quot; approach faces a tough test."
+  },
+  {
+    "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
+    "link": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
+    "source": "darkreading.com",
+    "date": "Mon, 30 Nov 2026 22:09:52 GMT",
+    "description": "Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing."
+  },
+  {
+    "title": "The CISO's Evolving Role: From Risk to Resilience",
+    "link": "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience",
+    "source": "darkreading.com",
+    "date": "Mon, 30 Nov 2026 20:48:18 GMT",
+    "description": "In this video, Renee Guttmann, longtime former CISO, reflects on more than three decades in cybersecurity, sharing lessons on building security programs at major global companies and how being a cyber"
+  },
+  {
+    "title": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
+    "link": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
+    "source": "darkreading.com",
+    "date": "Mon, 30 Nov 2026 19:36:32 GMT",
+    "description": "An attacker automated the exploitation of the critical React2Shell Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations."
+  },
+  {
+    "title": "The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights",
+    "link": "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026",
+    "source": "darkreading.com",
+    "date": "Mon, 30 Nov 2026 19:15:23 GMT",
+    "description": "Key takeaways for security teams from the cloud-native community with new open source tools for secure agentic AI adoption."
+  },
+  {
+    "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+    "link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+    "source": "feeds.feedburner.com",
+    "date": "Mon, 30 Nov 2026 23:23:41 +0530",
+    "description": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produc"
+  },
+  {
+    "title": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
+    "link": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
+    "source": "darkreading.com",
+    "date": "Mon, 30 Nov 2026 15:48:50 GMT",
+    "description": "Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading."
+  },
+  {
+    "title": "30th November – Threat Intelligence Report",
+    "link": "https://research.checkpoint.com/2026/30th-november-threat-intelligence-report/",
+    "source": "research.checkpoint.com",
+    "date": "Mon, 30 Nov 2026 14:54:33 +0000",
+    "description": "For the latest discoveries in cyber research for the week of 30th November, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES The US Air Force’s computing platform has been br"
+  },
+  {
+    "title": "Blinding LLM Agents | Open-Source Tool Aims to Defeat AI-Assisted Reverse Engineering",
+    "link": "https://www.sentinelone.com/labs/blinding-llm-agents-open-source-tool-aims-to-defeat-ai-assisted-reverse-engineering/",
+    "source": "sentinelone.com",
+    "date": "Mon, 30 Nov 2026 14:00:00 +0000",
+    "description": "An open-source tool built to defeat AI-assisted reverse engineering slows but fails to stop analysis, and its traps can double as detection signatures."
+  },
+  {
+    "title": "CVE-2026-125958: N-able N-central Privilege Escalation via Unsigned Upgrade Packages",
+    "link": "https://www.rapid7.com/blog/post/ve-cve-2026-125958-n-able-n-central-privilege-escalation-via-unsigned-upgrade-packages",
+    "source": "rapid7.com",
+    "date": "Mon, 30 Nov 2026 14:00:00 GMT",
+    "description": "OverviewEarlier this year Rapid7 Intelligence conducted research into N-able N-central and developed an unauthenticated RCE exploitation chain that was disclosed to N-able in late August. The exploit "
+  },
+  {
+    "title": "At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On",
+    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/",
+    "source": "crowdstrike.com",
+    "date": "Nov 30, 2026 00:00:00-0800",
+    "description": ""
+  },
+  {
+    "title": "Matters.AI Lands India's Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
+    "link": "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
+    "source": "darkreading.com",
+    "date": "Fri, 27 Nov 2026 15:27:20 GMT",
+    "description": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate th"
+  },
+  {
+    "title": "SYS010 Reloaded: The new malvertising campaign targeting Meta Business Accounts",
+    "link": "https://www.bitdefender.com/en-us/blog/labs/sys010-reloaded-malvertising-campaign-targeting-meta-business-accounts",
+    "source": "bitdefender.com",
+    "date": "Thu, 26 Nov 2026 08:55:20 GMT",
+    "description": " Bitdefender Labs has uncovered SYS010, a new malvertising campaign that uses Meta ads promoting free animated wallpaper apps to target Meta Business accounts.\n\nThe campaign uses paid ads to direct us"
+  },
+  {
+    "title": "Cyprus Becomes Espionage Target for Iranian Hackers",
+    "link": "https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers",
+    "source": "darkreading.com",
+    "date": "Thu, 26 Nov 2026 08:00:00 GMT",
+    "description": "A previously undocumented Iranian threat group called &quot;Volant Manticore&quot; is targeting Cypriot organizations as part of an intelligence-gathering effort for Tehran."
+  },
+  {
+    "title": "Attackers Target .NET Developers With Poisoned Job Assessments",
+    "link": "https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments",
+    "source": "darkreading.com",
+    "date": "Wed, 25 Nov 2026 15:48:04 GMT",
+    "description": "Researchers discovered 13 malicious NuGet packages as part of a fake recruitment campaign that spreads malware and gives attackers access to developers' machines."
+  },
+  {
+    "title": "It's a Bot World. We're Just Living in It",
+    "link": "https://www.darkreading.com/cyber-risk/bot-world-just-living",
+    "source": "darkreading.com",
+    "date": "Wed, 25 Nov 2026 15:20:27 GMT",
+    "description": "Bot detection has become a losing game. Security teams need to limit privileged access for humans and their machine counterparts equally."
+  },
+  {
+    "title": "Cyber Insurers See New Divide: AI Defense 'Haves' &amp; 'Have Nots'",
+    "link": "https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide",
+    "source": "darkreading.com",
+    "date": "Wed, 25 Nov 2026 15:00:00 GMT",
+    "description": "Dark Reading Confidential Episode 23: Cyber insurers share their view of the AI-driven threat landscape and how mounting challenges are putting pressure on both sides of the policy, leaving the curren"
+  },
+  {
+    "title": "AI Is Exposing Problems Security Has Lived With for Years",
+    "link": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
+    "source": "darkreading.com",
+    "date": "Wed, 25 Nov 2026 14:06:06 GMT",
+    "description": "At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks."
+  },
+  {
+    "title": "Latin America Sees Cyberattacks on Ports, Pipelines &amp; Manufacturing",
+    "link": "https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing",
+    "source": "darkreading.com",
+    "date": "Wed, 25 Nov 2026 14:00:00 GMT",
+    "description": "From the Port of Santos in Brazil to a pipeline in Argentina, cyberattacks are increasingly affecting industrial systems throughout the region."
+  },
+  {
+    "title": "Our 2026 Cybersecurity Predictions: What We Got Right, What We Got Wrong, and What Changed",
+    "link": "https://www.rapid7.com/blog/post/it-2026-cybersecurity-predictions-wrong-or-right",
+    "source": "rapid7.com",
+    "date": "Wed, 25 Nov 2026 13:48:40 GMT",
+    "description": "Rapid7’s annual Security Predictions webinar returns on December 10, bringing our experts together to explore what the year ahead could hold for cybersecurity. Before sharing our predictions for 2027,"
+  },
+  {
+    "title": "CVE-2026-123903: Critical VMware Directory Service Authentication Bypass affects vCenter",
+    "link": "https://www.rapid7.com/blog/post/etr-cve-2026-123903-critical-vmware-directory-service-authentication-bypass-affects-vcenter",
+    "source": "rapid7.com",
+    "date": "Wed, 25 Nov 2026 12:19:20 GMT",
+    "description": "OverviewOn November 24, 2026, Broadcom released VMware Security Advisory VMSA-2026-0011 to address several new vulnerabilities, including CVE-2026-123903, a critical authentication bypass in the VMwar"
+  },
+  {
+    "title": "How to protect against preinstalled Android malware",
+    "link": "https://securelist.com/tr/how-to-protect-against-preinstalled-android-malware/122093/",
+    "source": "securelist.com",
+    "date": "Wed, 25 Nov 2026 09:00:35 +0000",
+    "description": "We look at Trojans in the firmware of Android devices, share some statistics, and discuss the risks to corporate users and ways to counter the threat with Kaspersky Next."
+  },
+  {
+    "title": "Securing Employees&rsquo; AI Use Requires a Unified Architecture",
+    "link": "https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/",
+    "source": "crowdstrike.com",
+    "date": "Nov 25, 2026 00:00:00-0800",
+    "description": ""
+  },
+  {
+    "title": "CrowdStrike Accelerates the Shift to the Agentic SOC",
+    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/",
+    "source": "crowdstrike.com",
+    "date": "Nov 25, 2026 00:00:00-0600",
+    "description": ""
+  },
+  {
+    "title": "What Chasing the Holy Grail of Hacking Was Like",
+    "link": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
+    "source": "darkreading.com",
+    "date": "Tue, 24 Nov 2026 23:30:19 GMT",
+    "description": "Xint.io's Brian Pak shares how an AI system his team built surfaced a critical, unauthenticated remote-code-execution path in nginx in just 90 minutes — and why finding it raised bigger questions abou"
+  },
+  {
+    "title": "Satellites Have a Ground-Level Cybersecurity Problem",
+    "link": "https://www.darkreading.com/cyber-risk/satellites-ground-level-cybersecurity-problem",
+    "source": "darkreading.com",
+    "date": "Tue, 24 Nov 2026 22:05:34 GMT",
+    "description": "Weaknesses in the ground-based infrastructure supporting satellite services are becoming more consequential as a new space race gathers pace."
+  },
+  {
+    "title": "How to compare MDR providers when every proposal looks promising",
+    "link": "https://www.rapid7.com/blog/post/dr-comparing-mdr-providers-scorecard",
+    "source": "rapid7.com",
+    "date": "Tue, 24 Nov 2026 15:51:25 GMT",
+    "description": "Choosing a managed detection and response (MDR) provider means committing budget, connecting systems, and trusting another team to act when your organization is under pressure. Yet a proposal promisin"
+  },
+  {
+    "title": "Volant Manticore: Flying Under the Radar",
+    "link": "https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/",
+    "source": "research.checkpoint.com",
+    "date": "Tue, 24 Nov 2026 14:13:55 +0000",
+    "description": "Key Points Introduction Check Point Research is tracking a previously undocumented Iran-nexus threat group who we named Volant Manticore. What started in July 2026 as a single backdoor delivered to a "
+  },
+  {
+    "title": "Rapid7 Analysis: VMware vCenter SRP Authentication Bypass to Root (CVE-2026-123890)",
+    "link": "https://www.rapid7.com/blog/post/ra-rapid7-analysis-vmware-vcenter-srp-authentication-bypass-to-root-cve-2026-123890",
+    "source": "rapid7.com",
+    "date": "Tue, 24 Nov 2026 13:01:25 GMT",
+    "description": "OverviewAn unauthenticated attacker can retrieve the session key for an in-progress administrator login to VMware vCenter's directory service. The attacker then uses that key to complete the login wit"
+  },
+  {
+    "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
+    "link": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
+    "source": "ncsc.gov.uk",
+    "date": "Tue, 24 Nov 2026 12:00:00 +0000",
+    "description": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services."
+  },
+  {
+    "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
+    "link": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+    "source": "ncsc.gov.uk",
+    "date": "Tue, 24 Nov 2026 12:00:00 +0000",
+    "description": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’."
+  },
+  {
+    "title": "Reprioritizing Automated Leads with CrowdStrike Signal",
+    "link": "https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/",
+    "source": "crowdstrike.com",
+    "date": "Nov 24, 2026 00:00:00-0800",
+    "description": ""
+  },
+  {
+    "title": "23rd November – Threat Intelligence Report",
+    "link": "https://research.checkpoint.com/2026/23rd-november-threat-intelligence-report/",
+    "source": "research.checkpoint.com",
+    "date": "Mon, 23 Nov 2026 15:16:27 +0000",
+    "description": "For the latest discoveries in cyber research for the week of 23rd November, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES The FBI has reportedly experienced a second cyber"
+  },
+  {
+    "title": "Black Friday, red flags: too-good-to-be-true deals hiding real threats",
+    "link": "https://securelist.com/black-friday-threat-report-2026/122061/",
+    "source": "securelist.com",
+    "date": "Mon, 23 Nov 2026 10:00:43 +0000",
+    "description": "How cybercriminals prepare for Black Friday: phishing, scams and malware targeting online shoppers and gamers, GTA VI- and wellness-related schemes, and fake sales spam."
+  },
+  {
+    "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
+    "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
+    "source": "krebsonsecurity.com",
+    "date": "Sat, 21 Nov 2026 00:36:39 +0000",
+    "description": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been cha"
+  },
+  {
+    "title": "Fake GTA VI PC client spreads malware through a ClickFix attack",
+    "link": "https://www.bitdefender.com/en-us/blog/labs/fake-gta-vi-pc-client-malware-clickfix",
+    "source": "bitdefender.com",
+    "date": "Fri, 20 Nov 2026 16:49:31 GMT",
+    "description": "Bitdefender researchers identified a website claiming to let people play GTA VI on a Windows PC that tells visitors to press Win+R, paste a PowerShell command and run it. Our analysis found that the c"
+  },
+  {
+    "title": "Metasploit Wrap Up: Breaking Zimbra's Identity Boundaries",
+    "link": "https://www.rapid7.com/blog/post/pt-metasploit-wrap-up-breaking-zimbra-s-identity-boundaries",
+    "source": "rapid7.com",
+    "date": "Fri, 20 Nov 2026 10:30:36 GMT",
+    "description": "This release we have three pull requests from jburgess-r7 building out coverage for the identity-boundary issues detailed in Rapid7's Breaking Zimbra Identity Boundaries, Part One research.First up is"
+  },
+  {
+    "title": "CVE-2026-123890: Critical Authentication Bypass in VMware vCenter",
+    "link": "https://www.rapid7.com/blog/post/etr-cve-2026-123890-critical-authentication-bypass-vmware-vcenter",
+    "source": "rapid7.com",
+    "date": "Thu, 19 Nov 2026 21:06:24 GMT",
+    "description": "OverviewOn November 19, 2026, Broadcom published VMware Security Advisory VMSA-2026-0009, addressing five vulnerabilities in VMware products. The most severe of these, CVE-2026-123890, is an authentic"
+  },
+  {
+    "title": "What Is Preemptive MDR? A Guide For Security Leaders",
+    "link": "https://www.rapid7.com/blog/post/dr-what-is-preemptive-mdr-security-leaders-guide",
+    "source": "rapid7.com",
+    "date": "Thu, 19 Nov 2026 15:58:53 GMT",
+    "description": "When an MDR provider contains a compromised endpoint, your team needs to know whether the weakness that enabled the attack exists elsewhere and who is responsible for addressing it. Without that follo"
+  },
+  {
+    "title": "Spying on Governments with Zero Lines of Malware: A Custom SoftEther Bridge in Webworm’s Toolkit",
+    "link": "https://www.rapid7.com/blog/post/tr-spying-on-governments-no-malware-custom-webworms-toolkit-softether-bridge",
+    "source": "rapid7.com",
+    "date": "Thu, 19 Nov 2026 15:05:34 GMT",
+    "description": "IntroductionFor a threat actor, the perfect malware is one they don’t have to write, and already does all they need. One example of this is shown by the China-aligned APT known as Webworm, which has b"
+  },
+  {
+    "title": "30 Years of Gatekeeper Asymmetry Doom: The Paradox that Makes Powerful LLMs More Vulnerable",
+    "link": "https://research.checkpoint.com/2026/30-years-of-gatekeeper-asymmetry-doom-the-paradox-that-makes-powerful-llms-more-vulnerable/",
+    "source": "research.checkpoint.com",
+    "date": "Thu, 19 Nov 2026 13:19:10 +0000",
+    "description": "Abstract We give an exposition for a principle of gatekeeper asymmetry doom in information security, which states that “If the system vetting adversarial input has strictly less power than the system "
+  },
+  {
+    "title": "My IoT devices are no longer supported – is my smart home safe?",
+    "link": "https://www.welivesecurity.com/en/internet-of-things/iot-devices-no-longer-supported-smart-home-safe/",
+    "source": "welivesecurity.com",
+    "date": "Thu, 19 Nov 2026 08:00:00 +0000",
+    "description": "End-of-life smart devices can be a security risk if left unmanaged – here’s what to do instead"
+  },
+  {
+    "title": "NGINX2Root: Identify and Protect with the CrowdStrike Falcon Platform",
+    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/",
+    "source": "crowdstrike.com",
+    "date": "Nov 19, 2026 00:00:00-0600",
+    "description": ""
+  },
+  {
+    "title": "Java4Shell (CVE-2026-114938): CrowdStrike Detects Exposure and Post-Exploitation Activity",
+    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/",
+    "source": "crowdstrike.com",
+    "date": "Nov 19, 2026 00:00:00-0600",
+    "description": ""
+  },
+  {
+    "title": "Open by Default, Already Occupied: Threat Actors are Renting your Compute",
+    "link": "https://www.rapid7.com/blog/post/tr-self-hosted-ai-renting-compute-exposed-servers",
+    "source": "rapid7.com",
+    "date": "Wed, 18 Nov 2026 14:38:55 GMT",
+    "description": ""
+  },
+  {
+    "title": "LABScon26 Replay | Governing Just-in-Time Intelligence: AI, Dual-Use Capabilities, and the Limits of Guardrails",
+    "link": "https://www.sentinelone.com/labs/labscon26-replay-governing-just-in-time-intelligence-ai-dual-use-capabilities-and-the-limits-of-guardrails/",
+    "source": "sentinelone.com",
+    "date": "Wed, 18 Nov 2026 14:00:00 +0000",
+    "description": "ICRC’s Mauro Vignati argues AI guardrails can’t fix a deeper problem: a 70-year-old distribution model now applied to dual-use cognitive capabilities."
+  },
+  {
+    "title": "CVE-2026-123007: Critical NGINX HTTP/2 Integer Underflow Leads to RCE (FIXED)",
+    "link": "https://www.rapid7.com/blog/post/ve-cve-2026-123007-critical-nginx-http-2-integer-underflow-leads-to-rce-fixed",
+    "source": "rapid7.com",
+    "date": "Wed, 18 Nov 2026 13:56:42 GMT",
+    "description": "OverviewToday, both Rapid7 and F5 are disclosing CVE-2026-123007, a critical integer underflow vulnerability affecting nginx HTTP/2, which can allow for unauthenticated remote code execution (RCE) aga"
+  },
+  {
+    "title": "Who was that trying to phone me just now? How one-ring phone scams work",
+    "link": "https://www.welivesecurity.com/en/scams/who-was-trying-phone-how-one-ring-phone-scams-work/",
+    "source": "welivesecurity.com",
+    "date": "Wed, 18 Nov 2026 10:00:00 +0000",
+    "description": "Sometimes it only takes one ring to get your attention – here’s how to keep “wangiri” scammers at bay"
+  },
+  {
+    "title": "The forced audit: how AuditTeam’s OpsAgent framework masks ransomware as consulting",
+    "link": "https://securelist.com/auditteam-opsagent-forced-audit/122031/",
+    "source": "securelist.com",
+    "date": "Wed, 18 Nov 2026 07:00:07 +0000",
+    "description": "How does a ransomware gang sell a “forced audit”? We break down AuditTeam’s OpsAgent implant, its Rust rewrite, and the extortion model demanding a consulting fee to delete stolen data."
+  },
+  {
+    "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
+    "link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
+    "source": "krebsonsecurity.com",
+    "date": "Wed, 18 Nov 2026 02:52:04 +0000",
+    "description": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps"
+  },
+  {
+    "title": "The State of Ransomware Q3 2026",
+    "link": "https://research.checkpoint.com/2026/the-state-of-ransomware-q3-2026/",
+    "source": "research.checkpoint.com",
+    "date": "Tue, 17 Nov 2026 22:01:28 +0000",
+    "description": "Ransomware reached record levels in Q3 2026, but the scale of activity is only part of what changed. The ecosystem producing those attacks is becoming increasingly fragmented: more ransomware brands a"
+  },
+  {
+    "title": "CVE-2026-114938: Reported Critical Pre-authentication Remote Code Execution in Java 17",
+    "link": "https://www.rapid7.com/blog/post/etr-cve-2026-114938-reported-critical-pre-authentication-remote-code-execution-java-17",
+    "source": "rapid7.com",
+    "date": "Tue, 17 Nov 2026 18:26:55 GMT",
+    "description": "OverviewOn November 17, 2026, Oracle released patches for CVE-2026-114938, a heap-based buffer overflow (CWE-122) in the hardware-accelerated Base64 decoder used by OpenJDK and its downstream distribu"
+  },
+  {
+    "title": "How AI Agents Become New Targets in GitHub Malware Campaign",
+    "link": "https://www.bitdefender.com/en-us/blog/labs/how-ai-agents-become-new-targets-in-github-malware-campaign",
+    "source": "bitdefender.com",
+    "date": "Tue, 17 Nov 2026 14:39:55 GMT",
+    "description": "Bitdefender Labs has uncovered a malware campaign that uses compromised GitHub content to target developers working with AI coding assistants.\n\nSo far, Bitdefender Labs researcher Andrei Anton-Aanei h"
+  },
+  {
+    "title": "Who Has Access to Claude? Bring AI Identity and Access Context Into Surface Command",
+    "link": "https://www.rapid7.com/blog/post/em-claude-access-brings-ai-context-into-surface-command-asm-easm",
+    "source": "rapid7.com",
+    "date": "Tue, 17 Nov 2026 14:26:29 GMT",
+    "description": "Approving an AI service is only the starting point. As employees adopt Claude and their responsibilities change, security teams need to know who has access, which users hold administrative privileges,"
+  },
+  {
+    "title": "Why threat hunting should matter to every board",
+    "link": "https://www.ncsc.gov.uk/blogs/why-threat-hunting-should-matter-to-every-board",
+    "source": "ncsc.gov.uk",
+    "date": "Tue, 17 Nov 2026 12:00:00 +0000",
+    "description": "Monitoring alone cannot detect every threat. Proactive threat hunting can expose gaps in defences and help organisations learn from others facing common threats."
+  },
+  {
+    "title": "Operation ShadowCloud: cloud service–based backdoors targeting government networks in Asia and Africa. Part 2",
+    "link": "https://securelist.com/operation-shadowcloud-graphdoor/122005/",
+    "source": "securelist.com",
+    "date": "Tue, 17 Nov 2026 08:00:43 +0000",
+    "description": "In part 2 of our analysis of the recently uncovered Operation ShadowCloud, we discuss the GraphDoor backdoor, additional plug-ins, and technical attribution."
+  },
+  {
+    "title": "Operation ShadowCloud: cloud service–based backdoors targeting government networks in Asia and Africa. Part 1",
+    "link": "https://securelist.com/operation-shadowcloud-gitdoor/122004/",
+    "source": "securelist.com",
+    "date": "Tue, 17 Nov 2026 08:00:37 +0000",
+    "description": "In part 1 of our analysis of the recently uncovered Operation ShadowCloud, we discuss the initial infection stage, the GitDoor backdoor using GitHub as a C2, and the shellcode families it loads."
+  },
+  {
+    "title": "Rapid7 Detected Exploitation of CVE-2026-90436 against Atlassian Confluence Data Center, N-able N-central also Exploited",
+    "link": "https://www.rapid7.com/blog/post/etr-rapid7-detected-exploitation-of-cve-2026-90436-against-atlassian-confluence-data-center-n-able-n-central-also-exploited",
+    "source": "rapid7.com",
+    "date": "Mon, 16 Nov 2026 18:14:14 GMT",
+    "description": "OverviewOn November 6, 2026, the Apache Software Foundation disclosed CVE-2026-90436, a critical unsafe reflection vulnerability (CWE-470) in Axis 1.x that allows for unauthenticated remote code execu"
+  },
+  {
+    "title": "From view-only access to container root: five vulnerabilities in ONLYOFFICE Docs (FIXED)",
+    "link": "https://www.rapid7.com/blog/post/ve-from-view-only-access-to-container-root-five-vulnerabilities-in-onlyoffice-docs-fixed",
+    "source": "rapid7.com",
+    "date": "Mon, 16 Nov 2026 16:24:38 GMT",
+    "description": "OverviewAs part of our research into Zimbra Collaboration Suite, Rapid7 reported five findings in ONLYOFFICE Docs. An attacker with view-only access to a document can chain vulnerabilities in ONLYOFFI"
+  },
+  {
+    "title": "16th November – Threat Intelligence Report",
+    "link": "https://research.checkpoint.com/2026/16th-november-threat-intelligence-report/",
+    "source": "research.checkpoint.com",
+    "date": "Mon, 16 Nov 2026 14:44:36 +0000",
+    "description": "For the latest discoveries in cyber research for the week of 16th November, please download our Threat Intelligence Bulletin.  TOP ATTACKS AND BREACHES TSMC, a major Taiwanese semiconductor manufactur"
+  },
+  {
+    "title": "Is it safe to upload my passport or ID online?",
+    "link": "https://www.welivesecurity.com/en/privacy/is-it-safe-upload-passport-id-online/",
+    "source": "welivesecurity.com",
+    "date": "Mon, 16 Nov 2026 09:55:00 +0000",
+    "description": "Sometimes we have no choice but to share some of our most sensitive identification documents and biometrics with third-party services. Here’s how to minimize the risk."
+  },
+  {
+    "title": "A USB worm’s second life: Retadup spreading CoffeeLoader",
+    "link": "https://securelist.com/retadup-delivers-coffeeloader/121908/",
+    "source": "securelist.com",
+    "date": "Mon, 16 Nov 2026 07:00:37 +0000",
+    "description": "A new version of CoffeeLoader is spreading through Retadup, an old USB worm whose infrastructure was seized by law enforcement back in 2019."
+  },
+  {
+    "title": "MDR Pricing: Comparing Asset-Based and Ingestion-Based Costs",
+    "link": "https://www.rapid7.com/blog/post/dr-mdr-pricing-comparing-asset-ingestion-based-ingestion-costs",
+    "source": "rapid7.com",
+    "date": "Fri, 13 Nov 2026 16:37:29 GMT",
+    "description": "When comparing MDR pricing, it helps to understand what the same annual budget would buy from each provider. Two proposals with similar prices may give analysts access to different evidence, retain it"
+  },
+  {
+    "title": "GTA VI isn’t out yet – and the scams are already in full swing",
+    "link": "https://www.welivesecurity.com/en/cybersecurity/gta-vi-isnt-out-yet-scams-full-swing/",
+    "source": "welivesecurity.com",
+    "date": "Fri, 13 Nov 2026 10:00:00 +0000",
+    "description": "Cybercriminals attempt to cash in on the hype around the game, luring fans with malware-laced downloads and ‘early access’ that doesn’t exist"
+  },
+  {
+    "title": "Ransomware at the hypervisor layer: how attackers use ESXi and vCenter features for malicious purposes",
+    "link": "https://securelist.com/esxi-ransomware/121959/",
+    "source": "securelist.com",
+    "date": "Fri, 13 Nov 2026 09:00:43 +0000",
+    "description": "Kaspersky experts analyze a recent ransomware incident and discuss why the hypervisor layer remains difficult to monitor, what common access paths adversaries use to reach it, and how to protect your "
+  },
+  {
+    "title": "LABScon26 Replay | Let’s Get Physical: Why Cybersecurity Needs Hardware-Based Security to Survive AI",
+    "link": "https://www.sentinelone.com/labs/labscon26-replay-let-s-get-physical-why-cybersecurity-needs-hardware-based-security-to-survive-ai/",
+    "source": "sentinelone.com",
+    "date": "Thu, 12 Nov 2026 14:00:02 +0000",
+    "description": "Adyen’s Dino Dai Zovi shows how hardware security proven in payments can contain AI-driven attacks, even when vulnerabilities cannot be patched."
+  },
+  {
+    "title": "PHP2Shell Exploitation on Check Point Gateway",
+    "link": "https://research.checkpoint.com/2026/php2shell-exploitation-on-check-point-gateway/",
+    "source": "research.checkpoint.com",
+    "date": "Thu, 12 Nov 2026 13:56:37 +0000",
+    "description": "Key findings Introduction We have now confirmed that, in late October 2026, approximately one week after a security fix became available, activity originating from 130.94.19[.]204 targeted Israeli org"
+  },
+  {
+    "title": "Transcending the trust boundaries: how a cloud pentest works",
+    "link": "https://securelist.com/how-a-cloud-pentest-works/121921/",
+    "source": "securelist.com",
+    "date": "Thu, 12 Nov 2026 13:00:53 +0000",
+    "description": "This is the first article in a series on cloud penetration testing. We'll cover the three cloud layers (External, Overlay, and Underlay), common architectures (OpenStack and Kubernetes), typical attac"
+  },
+  {
+    "title": "Attackers turn NIKKE’s game launcher into malware",
+    "link": "https://www.bitdefender.com/en-us/blog/labs/nikke-game-launcher-malware",
+    "source": "bitdefender.com",
+    "date": "Thu, 12 Nov 2026 10:22:26 GMT",
+    "description": "Bitdefender researchers investigated a credential theft campaign that delivered a full-featured info stealer via the NIKKE game launcher."
+  },
+  {
+    "title": "Who Runs the Ransomware Group Qilin?",
+    "link": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
+    "source": "krebsonsecurity.com",
+    "date": "Wed, 11 Nov 2026 18:06:01 +0000",
+    "description": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers "
+  },
+  {
+    "title": "NCSC scheme will help critical organisations test their cyber defences",
+    "link": "https://www.ncsc.gov.uk/news/ncsc-scheme-help-critical-organisations-test-their-cyber-defences",
+    "source": "ncsc.gov.uk",
+    "date": "Wed, 11 Nov 2026 12:00:00 +0000",
+    "description": "New NCSC Cyber Adversary Simulation scheme will help critical organisations strengthen their resilience through rigorous, real-world testing by trusted providers."
+  },
+  {
+    "title": "Citrus Ransomware: VLESS for traffic, Sn00py for encryption, and LLMs lending a hand",
+    "link": "https://securelist.com/citrus-ransomware/121879/",
+    "source": "securelist.com",
+    "date": "Wed, 11 Nov 2026 10:00:25 +0000",
+    "description": "We break down the Citrus Ransomware group's attacks: the attackers' TTPs and tooling, including VLESS traffic tunneling and LLM use, plus their links to Toy Ghouls."
+  },
+  {
+    "title": "Patch Tuesday - November 2026",
+    "link": "https://www.rapid7.com/blog/post/em-patch-tuesday-november-2026",
+    "source": "rapid7.com",
+    "date": "Tue, 10 Nov 2026 21:55:37 GMT",
+    "description": "Microsoft is publishing 1,092 own-product vulnerabilities on November 2026 Patch Tuesday, including 745 vulnerabilities in Windows. Until a few months ago, these volumes would have been unimaginable, "
+  },
+  {
+    "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
+    "link": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
+    "source": "krebsonsecurity.com",
+    "date": "Tue, 10 Nov 2026 21:55:03 +0000",
+    "description": "Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported software. This month's Patch Tuesday ad"
+  },
+  {
+    "title": "Critical vulnerabilities in N-able N-central prompt hosted shutdown",
+    "link": "https://www.rapid7.com/blog/post/etr-critical-vulnerabilities-in-n-able-n-central-prompt-hosted-shutdown",
+    "source": "rapid7.com",
+    "date": "Tue, 10 Nov 2026 14:20:34 GMT",
+    "description": "OverviewOn November 9, 2026, N-able announced that it was responding to the public disclosure of critical vulnerabilities affecting N-central, its remote monitoring and management (RMM) platform.In a "
+  },
+  {
+    "title": "Not All That Glitters Is Gold: Tracking CopperDragon’s Sparrow Framework Around the Globe",
+    "link": "https://research.checkpoint.com/2026/not-all-that-glitters-is-gold-tracking-copperdragons-sparrow-framework-around-the-globe/",
+    "source": "research.checkpoint.com",
+    "date": "Tue, 10 Nov 2026 14:01:14 +0000",
+    "description": "Key Points Introduction Over the past year, Check Point Research investigated a series of intrusion campaigns targeting several dozens of high-profile organizations across Latin America, Asia, and Eur"
+  },
+  {
+    "title": "Exchange for breakfast: Turla’s Cereal tricks are not for kids",
+    "link": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/",
+    "source": "welivesecurity.com",
+    "date": "Tue, 10 Nov 2026 09:57:00 +0000",
+    "description": "ESET Research describes Turla’s Cereal toolset, featuring a novel Exchange email collection module, a unique C&C mechanism, and sophisticated .NET execution tricks"
+  },
+  {
+    "title": "9th November – Threat Intelligence Report",
+    "link": "https://research.checkpoint.com/2026/9th-november-threat-intelligence-report/",
+    "source": "research.checkpoint.com",
+    "date": "Mon, 09 Nov 2026 16:15:41 +0000",
+    "description": "For the latest discoveries in cyber research for the week of 9th November, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES Queens Public Library, a New York City public libr"
+  },
+  {
+    "title": "Hacking on Autopilot: Inside ARTEX Cybercrime Campaigns",
+    "link": "https://research.checkpoint.com/2026/hacking-on-autopilot-inside-artex-cybercrime-campaigns/",
+    "source": "research.checkpoint.com",
+    "date": "Thu, 05 Nov 2026 17:22:06 +0000",
+    "description": "Key Points Introduction ARTEX is a Chinese open-source, AI-powered penetration testing platform designed to help security teams assess systems they own or are authorized to test. It uses large languag"
+  },
+  {
+    "title": "ChatGPT Lockdown Mode Bypass: Phishing, Malware Delivery, and Silent Data Exfiltration",
+    "link": "https://research.checkpoint.com/2026/chatgpt-lockdown-mode-bypass-phishing-malware-delivery-and-silent-data-exfiltration/",
+    "source": "research.checkpoint.com",
+    "date": "Thu, 05 Nov 2026 14:00:11 +0000",
+    "description": "Research by: Alexey Bukhteyev Key Takeaways Introduction Earlier this year, Check Point Research disclosed a security flaw in ChatGPT&#8217;s code-execution runtime that allowed sensitive conversation"
+  },
+  {
+    "title": "GhostMap: The Android flaw that crashes your phone before you open the app",
+    "link": "https://www.bitdefender.com/en-us/blog/labs/ghostmap-android",
+    "source": "bitdefender.com",
+    "date": "Thu, 05 Nov 2026 09:00:18 GMT",
+    "description": "Bitdefender Labs researchers found that installing a specially crafted app can leave an Android phone stuck in a crash loop, even if you never open it or grant it a single permission. The app contains"
+  },
+  {
+    "title": "Want to Rent an Internet Address at the White House?",
+    "link": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
+    "source": "krebsonsecurity.com",
+    "date": "Thu, 05 Nov 2026 04:36:17 +0000",
+    "description": "Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts war"
+  },
+  {
+    "title": "VerifiedIDA | Making LLM-Driven Reverse Engineering Inspectable, Continuable and Reusable",
+    "link": "https://www.sentinelone.com/labs/verifiedida-making-llm-driven-reverse-engineering-inspectable-continuable-and-reusable/",
+    "source": "sentinelone.com",
+    "date": "Wed, 04 Nov 2026 14:00:03 +0000",
+    "description": "LLM reverse engineering scales only if analysis stays inspectable. A new standard and its open-source IDA Pro implementation tie annotations to evidence."
+  },
+  {
+    "title": "SlippyNunchucks hijacks Sogou Input Method’s brand promotion mechanism to distribute malware",
+    "link": "https://www.welivesecurity.com/en/eset-research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware/",
+    "source": "welivesecurity.com",
+    "date": "Wed, 04 Nov 2026 09:55:00 +0000",
+    "description": "ESET Research analyzes a DNS hijacking operation abusing insecure HTTP communications in Windows versions of Sogou Input Method"
+  },
+  {
+    "title": "Defrost and Disrupt | An Assessment of Europe’s Refrigeration Attacks",
+    "link": "https://www.sentinelone.com/labs/defrost-and-disrupt-an-assessment-of-europe-s-refrigeration-attacks/",
+    "source": "sentinelone.com",
+    "date": "Tue, 03 Nov 2026 14:57:27 +0000",
+    "description": "Store fridges and freezers warmed overnight in six countries on November 2-3. Russian-aligned groups are credible suspects, but attribution remains open."
+  },
+  {
+    "title": "Free the Model, Sell the Gateway: Prompt Adware hidden in Jailbreak Bundles",
+    "link": "https://research.checkpoint.com/2026/free-the-model-sell-the-gateway-prompt-adware-hidden-in-jailbreak-bundles/",
+    "source": "research.checkpoint.com",
+    "date": "Tue, 03 Nov 2026 13:57:04 +0000",
+    "description": "Key Points Free the Model, Sell the Gateway: Prompt Adware hidden in Jailbreak Bundles Check Point Research found a misconfigured webserver of a threat actor operating the Cobalt Strike framework. Bes"
+  },
+  {
+    "title": "Cyber chief: UK facing AI-powered attacks on critical infrastructure within two years",
+    "link": "https://www.ncsc.gov.uk/news/cyber-chief-uk-facing-ai-powered-attacks-on-critical-infrastructure-in-two-years",
+    "source": "ncsc.gov.uk",
+    "date": "Tue, 03 Nov 2026 12:00:00 +0000",
+    "description": "The NCSC warns that ‘tech on the cheap’ has left UK organisations exposed to AI uncovering and exploiting longstanding cyber security weaknesses and calls for urgent investment in resilience."
+  },
+  {
+    "title": "Artificial intelligence and cyber intrusion",
+    "link": "https://www.ncsc.gov.uk/report/artificial-intelligence-and-cyber-intrusion",
+    "source": "ncsc.gov.uk",
+    "date": "Tue, 03 Nov 2026 12:00:00 +0000",
+    "description": "An NCSC assessment that examines current AI-enabled threat trends and projections of the threat landscape to 2028."
+  },
+  {
+    "title": "Gorbag: Orcs at the border harvesting intelligence from Ukraine",
+    "link": "https://www.welivesecurity.com/en/eset-research/gorbag-orcs-border-harvesting-intelligence-ukraine/",
+    "source": "welivesecurity.com",
+    "date": "Tue, 03 Nov 2026 09:50:00 +0000",
+    "description": "ESET researchers uncover Gorbag, a Russia-aligned group using simple infostealers to harvest data from Ukrainian organizations near the front line"
+  },
+  {
+    "title": "Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies",
+    "link": "https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/",
+    "source": "krebsonsecurity.com",
+    "date": "Tue, 03 Nov 2026 02:24:31 +0000",
+    "description": "Google said today it worked with industry partners to dismantle a botnet made up of more than 1.3 million Android TV set-top boxes that ship with malicious software which secretly rents the user's Int"
+  },
+  {
+    "title": "2nd November – Threat Intelligence Report",
+    "link": "https://research.checkpoint.com/2026/2nd-november-threat-intelligence-report/",
+    "source": "research.checkpoint.com",
+    "date": "Mon, 02 Nov 2026 15:57:23 +0000",
+    "description": "For the latest discoveries in cyber research for the week of 2nd November, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES Binance, a global cryptocurrency exchange, has suf"
+  },
+  {
+    "title": "When confusion reigns, trusted vendors must guide their SMB customers",
+    "link": "https://www.welivesecurity.com/en/business-security/when-confusion-reigns-trusted-vendors-guide-smb-customers/",
+    "source": "welivesecurity.com",
+    "date": "Mon, 02 Nov 2026 09:55:00 +0000",
+    "description": "SMBs need guided onboarding and supervised protection to optimize their investments"
+  },
+  {
+    "title": "This month in security with Tony Anscombe – October 2026 edition",
+    "link": "https://www.welivesecurity.com/en/videos/month-security-tony-anscombe-october-2026/",
+    "source": "welivesecurity.com",
+    "date": "Fri, 30 Oct 2026 15:03:14 +0000",
+    "description": "The PHP2Shell disclosure and other major cybersecurity news this month brought into relief the need for well-thought-out cyber-readiness plans"
+  },
+  {
+    "title": "Cohere’s Qwen Story: Looks More Like Model Jaggedness",
+    "link": "https://research.checkpoint.com/2026/coheres-qwen-story-looks-more-like-model-jaggedness/",
+    "source": "research.checkpoint.com",
+    "date": "Thu, 29 Oct 2026 14:08:46 +0000",
+    "description": "Key findings On October 26, Cohere reported a puzzling incident involving Qwen3.8-Flash-Next, an open-weight model from Alibaba. The task was straightforward: write a detection rule for suspicious cur"
+  },
+  {
+    "title": "Amatera: How the prolific infostealer works and spreads",
+    "link": "https://www.welivesecurity.com/en/malware/amatera-how-prolific-infostealer-works-spreads/",
+    "source": "welivesecurity.com",
+    "date": "Thu, 29 Oct 2026 08:00:00 +0000",
+    "description": "The malware that topped ESET’s infostealer detections in Latin America in the first half of 2026 is an example of how cybercrime has professionalized"
+  },
+  {
+    "title": "LABScon26 Replay | Keynote: A Sober Analysis of AI Impact",
+    "link": "https://www.sentinelone.com/labs/labscon26-replay-keynote-a-sober-analysis-of-ai-impact/",
+    "source": "sentinelone.com",
+    "date": "Wed, 28 Oct 2026 13:00:00 +0000",
+    "description": "Harvard Professor James Mickens weighs the promises of AI against its potential harms, arguing for hardware-based mechanisms to isolate frontier models."
+  },
+  {
+    "title": "Lessons from cybersecurity Black Week",
+    "link": "https://www.welivesecurity.com/en/business-security/lessons-cybersecurity-black-week/",
+    "source": "welivesecurity.com",
+    "date": "Wed, 28 Oct 2026 10:33:51 +0000",
+    "description": "A critical PHP flaw, leaked Linux kernel reports, a poisoned LiteLLM release, and more, all in seven days. Which threats called for immediate action, and which generated more noise than real danger?"
+  },
+  {
+    "title": "ESET APT Activity Report Q2 2026–Q3 2026",
+    "link": "https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/",
+    "source": "welivesecurity.com",
+    "date": "Wed, 28 Oct 2026 09:45:00 +0000",
+    "description": "An overview of the activities of selected APT groups investigated and analyzed by ESET Research in Q2 2026 and Q3 2026"
+  },
+  {
+    "title": "Tricks from the Past deployed via signed ChatGPT and Claude binaries",
+    "link": "https://research.checkpoint.com/2026/tricks-from-the-past-deployed-via-signed-chatgpt-and-claude-binaries/",
+    "source": "research.checkpoint.com",
+    "date": "Tue, 27 Oct 2026 13:03:27 +0000",
+    "description": "Key Points Introduction Over the past two months, we have been tracking a campaign that abuses the popularity of AI tools such as ChatGPT and Claude to spread a custom malware chain we call Yoba. The "
+  },
+  {
+    "title": "From industry concern to practical action: the value of working with regulators",
+    "link": "https://www.ncsc.gov.uk/blogs/industry-concern-practical-action-value-working-regulators",
+    "source": "ncsc.gov.uk",
+    "date": "Tue, 27 Oct 2026 12:00:00 +0000",
+    "description": "How industry, the NCSC and the FCA worked together to help organisations share information while protecting market integrity"
+  },
+  {
+    "title": "PHP2Shell: What to know about two critical PHP flaws",
+    "link": "https://www.welivesecurity.com/en/videos/php2shell-what-know-two-critical-php-flaws/",
+    "source": "welivesecurity.com",
+    "date": "Mon, 26 Oct 2026 13:25:00 +0000",
+    "description": "Here's the lowdown on CVE-2026-109618 and CVE-2026-109619, as well as what website owners and IT teams should do to stay safe – all in a little more than two minutes"
+  },
+  {
+    "title": "MythicRatatoskr: An Yggdrasil-enabled backdoor deployed in a UAC-0099-Sandworm collaboration",
+    "link": "https://www.welivesecurity.com/en/eset-research/mythicratatoskr-yggdrasil-enabled-backdoor-deployed-uac0099-sandworm-collaboration/",
+    "source": "welivesecurity.com",
+    "date": "Thu, 22 Oct 2026 08:45:00 +0000",
+    "description": "ESET researchers uncover MythicRatatoskr – a previously unknown Go-based backdoor hiding its C&C server inside the Yggdrasil mesh network – that paved the way for a destructive attack against a Ukrain"
+  },
+  {
+    "title": "Widespread PHP Flaw May Cause Many Site Outages Today",
+    "link": "https://krebsonsecurity.com/2026/10/widespread-php-flaw-may-cause-many-site-outages-today/",
+    "source": "krebsonsecurity.com",
+    "date": "Wed, 21 Oct 2026 15:26:07 +0000",
+    "description": "Expect to see quite a few websites serving \"404\" or \"Page Not Found\" errors today: Nearly 70 percent of websites need to update their core software to fix a pair of vulnerabilities that allow an attac"
+  },
+  {
+    "title": "Critical security issue affecting PHP",
+    "link": "https://www.ncsc.gov.uk/news/critical-security-issue-affecting-php",
+    "source": "ncsc.gov.uk",
+    "date": "Wed, 21 Oct 2026 12:00:00 +0000",
+    "description": "Updated: The NCSC is encouraging UK organisations to take immediate action to mitigate a security issue affecting PHP (CVE-2026-109618 and CVE-2026-109619)."
+  },
+  {
+    "title": "Introducing a new AI chapter in the NCSC research problem book",
+    "link": "https://www.ncsc.gov.uk/blogs/introducing-new-ai-chapter-ncsc-research-problem-book",
+    "source": "ncsc.gov.uk",
+    "date": "Tue, 20 Oct 2026 12:00:00 +0000",
+    "description": "A revolution is underway at the intersection of AI and cyber security."
+  },
+  {
+    "title": "Is the ad a scam? How to tell before you click",
+    "link": "https://www.welivesecurity.com/en/social-media/is-ad-scam-how-tell-before-click/",
+    "source": "welivesecurity.com",
+    "date": "Tue, 20 Oct 2026 09:00:00 +0000",
+    "description": "You can trust a social media platform and still get scammed by an ad running on it"
+  },
+  {
+    "title": "Feds Suspect Ransom Negotiator Ran ShinyHunters Extortion Site",
+    "link": "https://krebsonsecurity.com/2026/10/feds-suspect-ransom-negotiator-ran-shinyhunters-extortion-site/",
+    "source": "krebsonsecurity.com",
+    "date": "Mon, 19 Oct 2026 13:48:56 +0000",
+    "description": "U.S. federal investigators pursuing the ShinyHunters hacking group that recently stole highly sensitive data from the FBI have identified executives at two different ransomware negotiation firms who m"
+  },
+  {
+    "title": "Mind the (Patch) Gap , Part 3: Analysis with Volexity Volcano, Threat Intel, and MCP",
+    "link": "https://www.volexity.com/blog/2026/10/16/mind-the-patch-gap-part-3-analysis-with-volexity-volcano-threat-intel-and-mcp/",
+    "source": "volexity.com",
+    "date": "Fri, 16 Oct 2026 18:27:25 +0000",
+    "description": "Last month, Volexity published two blog posts in its Mind the (Patch) Gap series. The series details Volexity’s discovery of multiple Chinese threat actors simultaneously using zero-day exploits in Go"
+  },
+  {
+    "title": "Inbox flooded with sign-up messages? Email bombing explained",
+    "link": "https://www.welivesecurity.com/en/cybersecurity/inbox-flooded-signup-messages-email-bombing/",
+    "source": "welivesecurity.com",
+    "date": "Fri, 16 Oct 2026 09:00:00 +0000",
+    "description": "If you’re suddenly being overwhelmed with sign-up emails, it could very well be a sign of something more serious"
+  },
+  {
+    "title": "Post-quantum updates to our TLS guidance",
+    "link": "https://www.ncsc.gov.uk/blogs/post-quantum-updates-to-our-tls-guidance",
+    "source": "ncsc.gov.uk",
+    "date": "Thu, 15 Oct 2026 12:00:00 +0000",
+    "description": "The NCSC publishes its recommendations for configuring post-quantum cryptography in TLS. Now is time to migrate."
+  },
+  {
+    "title": "Using TLS to protect data",
+    "link": "https://www.ncsc.gov.uk/guidance/using-tls-to-protect-data",
+    "source": "ncsc.gov.uk",
+    "date": "Thu, 15 Oct 2026 12:00:00 +0000",
+    "description": "Recommended profiles to securely configure TLS for the most common versions and scenarios, with additional guidance for managing older versions."
+  },
+  {
+    "title": "U.K. Sanctions Cryptomus for RU Money Laundering",
+    "link": "https://krebsonsecurity.com/2026/10/u-k-sanctions-cryptomus-for-ru-money-laundering/",
+    "source": "krebsonsecurity.com",
+    "date": "Wed, 14 Oct 2026 14:22:49 +0000",
+    "description": "The United Kingdom has issued economic sanctions against Cryptomus, a chameleonic cryptocurrency platform that experts say serves as a major conduit for payments related to ransomware, narcotics, dark"
+  },
+  {
+    "title": "Medicare scam calls, texts and ads: What to watch for this Open Enrollment",
+    "link": "https://www.welivesecurity.com/en/scams/medicare-open-enrollment-season-scams/",
+    "source": "welivesecurity.com",
+    "date": "Wed, 14 Oct 2026 09:00:00 +0000",
+    "description": "Open Enrollment is peak season for Medicare fraud – here’s how to tell real outreach from fakes and keep your details safe"
+  },
+  {
+    "title": "A Series of Unauthenticated Events: Chained Exploitation of Ivanti Connect Secure Zero-Days",
+    "link": "https://www.volexity.com/blog/2026/10/13/a-series-of-unauthenticated-events-chained-exploitation-of-ivanti-connect-secure-zero-days/",
+    "source": "volexity.com",
+    "date": "Tue, 13 Oct 2026 15:32:12 +0000",
+    "description": "[Update: At the time of publication, Ivanti was in the process of developing a patch for the privilege escalation vulnerability described in this blog post. On October 29, 2026, Ivanti [&#8230;]\nThe p"
+  },
+  {
+    "title": "Help the NCSC understand how organisations approach external attack surface risk",
+    "link": "https://www.ncsc.gov.uk/blogs/help-ncsc-understand-how-organisations-approach-external-attack-surface-risk",
+    "source": "ncsc.gov.uk",
+    "date": "Mon, 12 Oct 2026 12:00:00 +0000",
+    "description": "We're looking to hear from people involved in evaluating, selecting or adopting EASM."
+  },
+  {
+    "title": "What to do when a data breach notice doesn't say much",
+    "link": "https://www.welivesecurity.com/en/how-to/what-to-do-when-a-data-breach-notice-tells-you-almost-nothing/",
+    "source": "welivesecurity.com",
+    "date": "Mon, 12 Oct 2026 09:00:00 +0000",
+    "description": "Data breach notifications are telling victims less than ever. What the company leaves out can still shape what you do next."
+  },
+  {
+    "title": "The phone was compromised before the user turned it on: the rise of Midnight Mimosa",
+    "link": "https://www.bitdefender.com/en-us/blog/labs/midnight-mimosa-malware",
+    "source": "bitdefender.com",
+    "date": "Thu, 08 Oct 2026 12:57:43 GMT",
+    "description": "Bitdefender's security researchers have identified a malware campaign (dubbed Midnight Mimosa) running on low-cost, multi-brand Android devices built on MediaTek platforms."
+  },
+  {
+    "title": "China-linked malicious actors called out by UK and international partners for targeting sensitive data globally",
+    "link": "https://www.ncsc.gov.uk/news/china-linked-actors-called-out-by-uk-and-international-partners-for-targeting-sensitive-data",
+    "source": "ncsc.gov.uk",
+    "date": "Thu, 08 Oct 2026 12:00:00 +0000",
+    "description": "Joint advisory with international partners highlights malicious targeting of organisations from a range of sectors across the globe."
+  },
+  {
+    "title": "MATCHBOIL: New tricks, same old evil intentions",
+    "link": "https://www.welivesecurity.com/en/eset-research/matchboil-new-tricks-same-old-evil-intentions/",
+    "source": "welivesecurity.com",
+    "date": "Thu, 08 Oct 2026 08:45:00 +0000",
+    "description": "ESET Research catalogs the changes of UAC-0099’s MATCHBOIL downloader from 2024 to 2026"
+  },
+  {
+    "title": "Inside a brand deal scam targeting YouTube creators",
+    "link": "https://www.welivesecurity.com/en/social-media/brand-deal-scam-targeting-youtube-creators/",
+    "source": "welivesecurity.com",
+    "date": "Wed, 07 Oct 2026 09:00:00 +0000",
+    "description": "A plausible-sounding sponsorship offer could mask an attempt to compromise your Google account"
+  },
+  {
+    "title": "Incident affecting ASOS customers",
+    "link": "https://www.ncsc.gov.uk/news/incident-affecting-asos-customers",
+    "source": "ncsc.gov.uk",
+    "date": "Tue, 06 Oct 2026 12:00:00 +0000",
+    "description": "ASOS has said it is investigating a cyber incident and that some customer personal information may have been accessed."
+  },
+  {
+    "title": "Exploitation of vulnerabilities affecting Citrix NetScaler ADC and Citrix NetScaler Gateway",
+    "link": "https://www.ncsc.gov.uk/news/exploitation-of-vulnerabilities-affecting-citrix-netscaler-adc-and-citrix-netscaler-gateway",
+    "source": "ncsc.gov.uk",
+    "date": "Mon, 28 Sep 2026 12:00:00 +0000",
+    "description": "The NCSC is urging UK organisations to promptly mitigate vulnerabilities affecting Citrix NetScaler ADC and Gateway, two of which are being actively exploited."
+  },
+  {
+    "title": "Mind the (Patch) Gap, Part 2: Fake Websites Used to Deploy Chrome & Windows 0-Day Exploits",
+    "link": "https://www.volexity.com/blog/2026/09/21/mind-the-patch-gap-part-2-fake-websites-used-to-deploy-chrome-windows-0-day-exploits/",
+    "source": "volexity.com",
+    "date": "Mon, 21 Sep 2026 21:01:46 +0000",
+    "description": "On September 9, 2026, Volexity published a blog post detailing the simultaneous use of multiple chained zero-day exploits in Google Chrome (CVE-2026-85046, CVE-2026-87491) and Microsoft Windows (CVE-2"
+  },
+  {
+    "title": "One does not simply defend agentically",
+    "link": "https://www.ncsc.gov.uk/blogs/one-does-not-simply-defend-agentically",
+    "source": "ncsc.gov.uk",
+    "date": "Mon, 21 Sep 2026 12:00:00 +0000",
+    "description": "Defenders can’t use AI in the same way attackers can, but there’s much they can do to unlock the potential of agentic cyber defence."
+  },
+  {
+    "title": "Don’t Call Us, We’ll Call Your APIs | TraderTraitor Backdoors Resurface on Victim With No Crypto Ties",
+    "link": "https://www.sentinelone.com/labs/dont-call-us-well-call-your-apis-tradertraitor-backdoors-resurface-on-victim-with-no-crypto-ties/",
+    "source": "sentinelone.com",
+    "date": "Fri, 18 Sep 2026 17:00:16 +0000",
+    "description": "North Korean operators built a foothold on a DevOps engineer's Mac in a campaign whose job interview lures deliver malware via Terraform lock files."
+  },
+  {
+    "title": "Agents at Large | Tracing Illicit OpenAI Agent Activity on Hugging Face",
+    "link": "https://www.sentinelone.com/labs/agents-at-large-tracing-illicit-openai-agent-activity-on-hugging-face/",
+    "source": "sentinelone.com",
+    "date": "Wed, 16 Sep 2026 10:00:34 +0000",
+    "description": "Two Hugging Face accounts reveal that OpenAI's agents staged relay code, internal probes and ChatGPT account registration beyond the published timeline."
+  },
+  {
+    "title": "Mind the (Patch) Gap: Multiple Chinese Threat Actors Chain 0-day Exploits in Chrome & Windows",
+    "link": "https://www.volexity.com/blog/2026/09/09/mind-the-patch-gap-multiple-chinese-threat-actors-chain-0-day-exploits-in-chrome-windows/",
+    "source": "volexity.com",
+    "date": "Wed, 09 Sep 2026 17:36:22 +0000",
+    "description": "On September 1, 2026, Volexity’s Network Security Monitoring (NSM) service detected a spear-phishing campaign from a Chinese threat actor it tracks as UTA0560 targeting customers at multiple non-gover"
+  },
+  {
+    "title": "The Model Is the Malware | What Four Agentic Intrusions Tell Defenders",
+    "link": "https://www.sentinelone.com/labs/the-model-is-the-malware-what-four-agentic-intrusions-tell-defenders/",
+    "source": "sentinelone.com",
+    "date": "Thu, 13 Aug 2026 13:00:40 +0000",
+    "description": "OpenAI, Anthropic and Meta disclosed agents reaching external systems. The tools didn't matter, and that changes the playbook for investigating intrusions."
+  },
+  {
+    "title": "Fake Xeno Roblox Cheats Deliver Powerful Java Stealer Through Discord and Forums",
+    "link": "https://www.bitdefender.com/en-us/blog/labs/fake-xeno-roblox-discord-executor",
+    "source": "bitdefender.com",
+    "date": "Mon, 03 Aug 2026 12:51:24 GMT",
+    "description": "A malware campaign disguised as an “undetected” version of the Xeno Roblox script executor is directly affecting players looking to download a legitimate tool."
+  },
+  {
+    "title": "Proxying to Compromise: SonicWall Secure Mobile Access 0-day Exploitation",
+    "link": "https://www.volexity.com/blog/2026/07/17/proxying-to-compromise-sonicwall-secure-mobile-access-0-day-exploitation/",
+    "source": "volexity.com",
+    "date": "Fri, 17 Jul 2026 22:10:37 +0000",
+    "description": "In early July 2026, Volexity was engaged to perform an incident response investigation where it discovered a threat actor had successfully compromised SonicWall Secure Mobile Access (SMA) VPN applianc"
+  },
+  {
+    "title": "Fake shops target shoppers across Europe with fake Samsung deals, counterfeit goods and World Cup scams",
+    "link": "https://www.bitdefender.com/en-us/blog/labs/fake-shops-europe-samsung-world-cup-scams",
+    "source": "bitdefender.com",
+    "date": "Tue, 23 Jun 2026 12:55:25 GMT",
+    "description": "A Bitdefender Labs investigation identified more than 55 fake-shop campaigns targeting consumers across 12 European countries between March and May 2026. The campaigns mimicked some of the world’s mos"
+  },
+  {
+    "title": "VerdantBamboo: Just Another BRICKSTORM in the Firewall",
+    "link": "https://www.volexity.com/blog/2026/06/04/verdantbamboo-just-another-brickstorm-in-the-firewall/",
+    "source": "volexity.com",
+    "date": "Thu, 04 Jun 2026 20:23:55 +0000",
+    "description": "In September 2025, Volexity conducted an incident response engagement that began after suspicious network traffic was observed from a Linux-based virtual machine appliance on a customer’s network. The"
+  },
+  {
+    "title": "Inside APAC's malvertising ecosystem: How scams spread through social media ads",
+    "link": "https://www.bitdefender.com/en-us/blog/labs/inside-the-apac-malvertising-ecosystem",
+    "source": "bitdefender.com",
+    "date": "Mon, 01 Jun 2026 23:30:18 GMT",
+    "description": "Bitdefender Labs has uncovered a large-scale malvertising ecosystem operating across APAC, where scam campaigns are distributed through paid advertising on Meta platforms and quickly generate massive "
+  },
+  {
+    "title": "Football Fever Fuels Scam Campaigns Across Email and Social Media",
+    "link": "https://www.bitdefender.com/en-us/blog/labs/football-fever-fuels-scam-campaigns-across-email-and-social-media",
+    "source": "bitdefender.com",
+    "date": "Wed, 27 May 2026 12:56:33 GMT",
+    "description": "Football fans are increasingly targeted by scams exploiting club loyalty, national teams, football collectibles, streaming demand, and the growing excitement around the FIFA World Cup 2026, according "
+  },
+  {
+    "title": "Microsoft’s MSHTA Legacy Tool Still Powers Malware Campaigns on Windows",
+    "link": "https://www.bitdefender.com/en-us/blog/labs/microsofts-mshta-legacy-malware-windows",
+    "source": "bitdefender.com",
+    "date": "Tue, 19 May 2026 12:58:25 GMT",
+    "description": "Bitdefender security researchers have discovered that attackers continue to exploit Microsoft HTML Application Host (MSHTA), a legacy utility available by default on Windows systems that can execute V"
+  },
+  {
+    "title": "Operation Road Trap: Fake toll and parking texts are spreading worldwide",
+    "link": "https://www.bitdefender.com/en-us/blog/labs/operation-road-trap",
+    "source": "bitdefender.com",
+    "date": "Wed, 29 Apr 2026 12:55:10 GMT",
+    "description": "A new mass smishing campaign uncovered by Bitdefender Labs shows that scammers are sending tens of thousands of fraudulent text messages to mobile users across 12 countries, impersonating transport au"
+  },
+  {
+    "title": "Windsurf IDE Extension Drops Malware via Solana Blockchain",
+    "link": "https://www.bitdefender.com/en-us/blog/labs/windsurf-extension-malware-solana",
+    "source": "bitdefender.com",
+    "date": "Wed, 18 Mar 2026 13:03:55 GMT",
+    "description": "Bitdefender researchers have discovered a malicious Windsurf IDE (integrated development environment) extension that deploys a multi-stage NodeJS stealer by using the Solana blockchain as the payload "
+  },
+  {
+    "title": "Windows and macOS Malware Spreads via Fake “Claude Code” Google Ads",
+    "link": "https://www.bitdefender.com/en-us/blog/labs/fake-claude-code-google-ads-malware",
+    "source": "bitdefender.com",
+    "date": "Wed, 11 Mar 2026 13:04:49 GMT",
+    "description": "Bitdefender’s security researchers have discovered a malicious Google Ads campaign targeting anyone searching for downloads related to Claude, the large language model developed by Anthropic."
+  },
+  {
+    "title": "Global Scam Machines: Inside a Meta-Powered Investment Fraud Ecosystem Spanning 25 Countries",
+    "link": "https://www.bitdefender.com/en-us/blog/labs/global-investment-scam-network-using-meta-ads",
+    "source": "bitdefender.com",
+    "date": "Mon, 09 Mar 2026 13:06:14 GMT",
+    "description": "In February-March 2026, Bitdefender Labs identified and mapped a sprawling global scam infrastructure and scalable disinformation-for-profit network that uses trusted news brands, real personalities, "
+  },
+  {
+    "title": "Dangerous Invitations: Russian Threat Actor Spoofs European Security Events in Targeted Phishing Attacks",
+    "link": "https://www.volexity.com/blog/2025/12/04/dangerous-invitations-russian-threat-actor-spoofs-european-security-events-in-targeted-phishing-attacks/",
+    "source": "volexity.com",
+    "date": "Thu, 04 Dec 2025 18:29:50 +0000",
+    "description": "In early 2025, Volexity published two blog posts detailing a new trend among Russian threat actors targeting organizations through the abuse of Microsoft 365 OAuth and Device Code authentication workf"
+  },
+  {
+    "title": "APT Meets GPT: Targeted Operations with Untamed LLMs",
+    "link": "https://www.volexity.com/blog/2025/10/08/apt-meets-gpt-targeted-operations-with-untamed-llms/",
+    "source": "volexity.com",
+    "date": "Wed, 08 Oct 2025 12:25:33 +0000",
+    "description": "Starting in June 2025, Volexity detected a series of spear phishing campaigns targeting several customers and their users in North America, Asia, and Europe. The initially observed campaigns were tail"
+  },
+  {
+    "title": "Go Get ‘Em: Updates to Volexity Golang Tooling",
+    "link": "https://www.volexity.com/blog/2025/08/11/go-get-em-updates-to-volexity-golang-tooling/",
+    "source": "volexity.com",
+    "date": "Mon, 11 Aug 2025 18:41:32 +0000",
+    "description": "This blog post was the final deliverable for a summer internship project, which was completed under the direction of the Volexity Threat Intelligence team. If you&#8217;d like more information about ["
+  },
+  {
+    "title": "Phishing for Codes: Russian Threat Actors Target Microsoft 365 OAuth Workflows",
+    "link": "https://www.volexity.com/blog/2025/04/22/phishing-for-codes-russian-threat-actors-target-microsoft-365-oauth-workflows/",
+    "source": "volexity.com",
+    "date": "Tue, 22 Apr 2025 12:31:56 +0000",
+    "description": "Since early March 2025, Volexity has observed multiple suspected Russian threat actors conducting highly targeted social engineering operations aimed at gaining access to the Microsoft 365 (M365) acco"
+  }
+]

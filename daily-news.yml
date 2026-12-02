@@ -1,0 +1,32 @@
+name: Update Hacking News Daily
+on:
+  schedule:
+    - cron: '0 6 * * *' # Runs every day at 6:00 AM UTC
+  workflow_dispatch: # Allows you to click a button to run it manually for testing
+
+permissions:
+  contents: write # Crucial: allows the action to commit the new news.json
+
+jobs:
+  update-news:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run news fetcher script
+        run: python fetch_news.py
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "GitHub Action Bot"
+          git config user.email "action@github.com"
+          git add news.json
+          # Only commit if there are actual changes to avoid errors
+          git diff --cached --quiet || git commit -m "chore: update hacking news [skip ci]"
+          git push
