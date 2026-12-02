@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://hackwatch.example.com/sitemap.xml
+Sitemap: https://news-hack.onrender.com/sitemap.xml
